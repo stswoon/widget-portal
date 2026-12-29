@@ -1,4 +1,5 @@
 import type { Core } from '@strapi/strapi';
+import { configurePageLayout } from './bootstrap/configure-page-layout';
 import { seedNexus } from './bootstrap/seed-nexus';
 
 export default {
@@ -22,6 +23,13 @@ export default {
       await seedNexus(strapi);
     } catch (error) {
       strapi.log.error('[nexus-seed] failed');
+      strapi.log.error(error);
+    }
+
+    try {
+      await configurePageLayout(strapi);
+    } catch (error) {
+      strapi.log.error('[page-layout] failed');
       strapi.log.error(error);
     }
   },

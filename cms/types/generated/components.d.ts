@@ -182,7 +182,7 @@ export interface WidgetsStepsWidget extends Struct.ComponentSchema {
 }
 
 declare module '@strapi/strapi' {
-  export module Public {
+  export namespace Public {
     export interface ComponentSchemas {
       'widgets.banner-widget': WidgetsBannerWidget;
       'widgets.breadcrumb-widget': WidgetsBreadcrumbWidget;

@@ -1409,6 +1409,28 @@
       "edition": "Standard",
       "email": "demo@nexus.local",
       "key": "NEXUS-IC6Z-229S-PFJ9"
+    },
+    {
+      "id": "16cb",
+      "productId": "abyss-below",
+      "name": "Abyss Below",
+      "price": 799,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-13WX-7KPS-FO40"
+    },
+    {
+      "id": "5dbc",
+      "productId": "crown-of-stars",
+      "name": "Crown of Stars",
+      "price": 2299,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-02DC-FIWC-OCZG"
     }
   ]
 }

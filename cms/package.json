@@ -17,18 +17,18 @@
     "upgrade:dry": "npx @strapi/upgrade latest --dry"
   },
   "dependencies": {
-    "@strapi/plugin-cloud": "5.18.1",
-    "@strapi/plugin-users-permissions": "5.18.1",
-    "@strapi/strapi": "5.18.1",
-    "better-sqlite3": "11.3.0",
-    "cms": "file:",
+    "@strapi/plugin-cloud": "5.68.0",
+    "@strapi/plugin-users-permissions": "5.68.0",
+    "@strapi/strapi": "5.68.0",
+    "better-sqlite3": "12.11.1",
     "fs-extra": "^10.0.0",
     "mime-types": "^2.1.27",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
-    "strapi-v5-plugin-populate-deep": "^4.0.5",
-    "styled-components": "^6.0.0"
+    "strapi-v5-plugin-populate-deep": "4.3.3",
+    "styled-components": "^6.0.0",
+    "widget-portal": "file:.."
   },
   "devDependencies": {
     "@types/node": "^20",
@@ -37,7 +37,7 @@
     "typescript": "^5"
   },
   "engines": {
-    "node": ">=18.0.0 <=22.x.x",
+    "node": ">=22.0.0 <=26.x.x",
     "npm": ">=6.0.0"
   },
   "strapi": {
