@@ -1,0 +1,38 @@
+portal/src/app-router-page-engine/PageEngineRenderWidget.tsx
+  s_9f59570c0aaa70::t_f9a44c0a35c043 51,61
+  s_9f59570c0aaa70::t_5b1db9dbf94ebb 62-66,71
+  s_9f59570c0aaa70::t_20088650fa1791 4-5,7,49-50,52-59,77-79,81-84,98,102
+  s_9f59570c0aaa70::t_a073e533de028b 6,10-39
+cms/src/api/page/controllers/page.ts
+  s_9f59570c0aaa70::t_ed4feb4ffb6b86 5-6,8-20
+portal/src/constants/routes.const.ts
+  s_9f59570c0aaa70::t_4fae0c35b0fa9c 12-13
+portal/src/app-router-page-engine/cmsWidgetReference.util.ts
+  s_9f59570c0aaa70::t_bb77f33084b25a 1
+  s_9f59570c0aaa70::t_a7359b9d357a44 2-21,26
+  s_9f59570c0aaa70::t_8f768fac733a0d 22-25
+cms/src/utils/hydrate-nested-widgets.ts
+  s_9f59570c0aaa70::t_63c4e24d69c31d 1-27,30,32-33,39-40,42-61,63-64
+  s_9f59570c0aaa70::t_402d8ebed13553 28-29,31,34-38,41,62
+portal/src/app-router-page-engine/cmsWidgetReference.util.test.ts
+  s_9f59570c0aaa70::t_451faff2497de2 2
+  s_9f59570c0aaa70::t_8898ee176dff63 1,3-34
+portal/src/app-router-page-engine/PageEngine.model.ts
+  s_9f59570c0aaa70::t_fc43e783c8bcf2 16-17,20-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5518a3f45efe0e8b4f6fa928743ec4ee0012c689",
+  "prompts": {},
+  "sessions": {
+    "s_9f59570c0aaa70": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "a4bba121-f297-49fb-92ef-9f5a9e2bfda4",
+        "model": "grok-4.6"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
