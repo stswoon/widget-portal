@@ -95,7 +95,10 @@ export const ProductPurchase: FC<ProductPurchaseProps> = memo(({ product }) => {
               </ToggleGroup>
             </Field>
             <p className="text-2xl font-extrabold">{formatPrice(product.price)}</p>
-            <Button className="bg-cta" onClick={buy}>
+            <Button
+              className="bg-cta h-[3.15rem] w-full rounded-full text-[1.05rem] font-bold shadow-[0_12px_28px_hsl(268_70%_50%_/_0.28),inset_0_1px_0_hsl(0_0%_100%_/_0.42)]"
+              onClick={buy}
+            >
               Купить
             </Button>
           </FieldGroup>

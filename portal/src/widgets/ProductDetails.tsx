@@ -51,9 +51,9 @@ export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ id, name })
         Купить ключ {product.name}
       </h1>
 
-      <div className="grid grid-cols-1 gap-4 min-[901px]:grid-cols-12">
-        <div className="flex flex-col gap-4 min-[901px]:col-span-6">
-          <div className="relative min-h-[280px] overflow-hidden rounded-[calc(var(--radius)+0.25rem)] aspect-video">
+      <div className="grid grid-cols-1 gap-4 min-[901px]:grid-cols-12 min-[901px]:items-start">
+        <div className="contents min-[901px]:col-span-6 min-[901px]:flex min-[901px]:flex-col min-[901px]:gap-4">
+          <div className="relative order-1 min-h-[280px] w-full min-w-0 overflow-hidden rounded-[calc(var(--radius)+0.25rem)] aspect-video">
             <Image src={imgSrc} alt={product.name} fill unoptimized priority className="object-cover" />
             {product.badge ? (
               <Badge className="absolute top-3 left-3" variant="secondary">
@@ -61,7 +61,7 @@ export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ id, name })
               </Badge>
             ) : null}
           </div>
-          <Card className="glass">
+          <Card className="glass order-2">
             <CardHeader>
               <CardTitle>О ключе</CardTitle>
             </CardHeader>
@@ -83,15 +83,7 @@ export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ id, name })
               </div>
             </CardContent>
           </Card>
-        </div>
-        <div className="min-[901px]:col-span-6">
-          <ProductPurchase product={product} />
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-4 min-[901px]:grid-cols-12">
-        <div className="min-[901px]:col-span-6">
-          <Card className="glass">
+          <Card className="glass order-4">
             <CardHeader>
               <CardTitle>Об игре</CardTitle>
             </CardHeader>
@@ -100,8 +92,13 @@ export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ id, name })
             </CardContent>
           </Card>
         </div>
-        <div className="min-[901px]:col-span-6">
-          <ProductSysReqs product={product} />
+        <div className="contents min-[901px]:col-span-6 min-[901px]:flex min-[901px]:flex-col min-[901px]:gap-4">
+          <div className="order-3 min-w-0">
+            <ProductPurchase product={product} />
+          </div>
+          <div className="order-5 min-w-0">
+            <ProductSysReqs product={product} />
+          </div>
         </div>
       </div>
     </div>
