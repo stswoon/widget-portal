@@ -1,0 +1,26 @@
+.gitignore
+  h_06e01297fc405a 15
+data-service/db.json
+  s_f540e64b82cf4b::t_2ac99e1437e348 1434-1477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a75870b9909fd651ccbf5ade79e8a0933f836d24",
+  "prompts": {},
+  "humans": {
+    "h_06e01297fc405a": {
+      "author": "stswoon <xx@xx.xx>"
+    }
+  },
+  "sessions": {
+    "s_f540e64b82cf4b": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3ddfd620ffez2fbvj6oJUqgLx",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
