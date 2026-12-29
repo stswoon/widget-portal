@@ -21,13 +21,14 @@
     "@strapi/plugin-users-permissions": "5.18.1",
     "@strapi/strapi": "5.18.1",
     "better-sqlite3": "11.3.0",
+    "cms": "file:",
     "fs-extra": "^10.0.0",
     "mime-types": "^2.1.27",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^6.0.0",
-    "styled-components": "^6.0.0",
-    "strapi-v5-plugin-populate-deep": "^4.0.5"
+    "strapi-v5-plugin-populate-deep": "^4.0.5",
+    "styled-components": "^6.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",

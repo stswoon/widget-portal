@@ -2,32 +2,32 @@ import "./globals.css";
 
 import type { Metadata } from "next";
 import { ReactNode } from "react";
+import { Manrope } from "next/font/google";
+import { ThemeProvider } from "next-themes";
 
-import { AppRouterCacheProvider } from "@mui/material-nextjs/v15-appRouter";
-import { Roboto } from "next/font/google";
-import { ThemeProvider } from "@mui/material/styles";
+import { cn } from "@/lib/utils";
+import { Toaster } from "@/components/ui/sonner";
 
-import theme from "../utils/theme";
-
-const roboto = Roboto({
-  weight: ["300", "400", "500", "700"],
-  subsets: ["latin"],
+const manrope = Manrope({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600", "700", "800"],
   display: "swap",
-  variable: "--font-roboto"
+  variable: "--font-sans"
 });
 
 export const metadata: Metadata = {
-  title: "WidgetPortal",
-  description: "Example of portal with configurable widgets"
+  title: "NEXUS — Widget Portal",
+  description: "Digital game keys storefront with configurable widgets"
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en" className={roboto.variable}>
+    <html lang="ru" className={cn("font-sans", manrope.variable)} suppressHydrationWarning>
       <body>
-        <AppRouterCacheProvider options={{ key: "css" }}>
-          <ThemeProvider theme={theme}>{children}</ThemeProvider>
-        </AppRouterCacheProvider>
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
+          {children}
+          <Toaster />
+        </ThemeProvider>
       </body>
     </html>
   );

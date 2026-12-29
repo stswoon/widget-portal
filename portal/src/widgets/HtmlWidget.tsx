@@ -1,5 +1,4 @@
 import { FC, memo } from "react";
-import { Box, Container } from "@mui/material";
 import { marked } from "marked";
 
 interface HtmlWidgetProps {
@@ -7,16 +6,12 @@ interface HtmlWidgetProps {
 }
 
 export const HtmlWidget: FC<HtmlWidgetProps> = memo(({ content }) => {
-  const contentHtml = marked.parse(content) as string;
+  const contentHtml = marked.parse(content ?? "") as string;
   return (
-    <Container maxWidth="xl" className="taHtmlWidget">
-      <Box
-        dangerouslySetInnerHTML={{ __html: contentHtml }}
-        border={1}
-        borderRadius={5}
-        padding={4}
-      />
-    </Container>
+    <div
+      className="taHtmlWidget flex flex-col gap-3 [&_h1]:text-[clamp(1.8rem,4vw,2.4rem)] [&_h1]:font-extrabold [&_h1]:tracking-tight [&_p]:text-muted-foreground [&_p]:max-w-[40rem]"
+      dangerouslySetInnerHTML={{ __html: contentHtml }}
+    />
   );
 });
 

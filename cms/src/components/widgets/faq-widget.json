@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_widgets_faq_widgets",
+  "info": {
+    "displayName": "FaqWidget"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "json"
+    },
+    "multiOpen": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "config": {}
+}

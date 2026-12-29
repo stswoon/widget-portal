@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_widgets_steps_widgets",
+  "info": {
+    "displayName": "StepsWidget"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "emoji": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

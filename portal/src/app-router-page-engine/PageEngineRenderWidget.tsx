@@ -11,13 +11,10 @@ interface PageEngineRenderWidgetProps {
   customHelperComponent?: ReactNode;
 }
 
-
-
 export const PageEngineRenderWidget: FC<PageEngineRenderWidgetProps> = memo(async (props) => {
-  const widgetData = {...props.cmsWidgetReference.widget[0]};
+  const widgetData = { ...props.cmsWidgetReference.widget[0] };
 
-  // const Widget = PAGE_ENGINE_REGISTER.get(widgetData.__component);
-  const Widget = PAGE_ENGINE_REGISTER.W.get(widgetData.__component) as (ComponentType | undefined);
+  const Widget = PAGE_ENGINE_REGISTER.W.get(widgetData.__component) as ComponentType | undefined;
 
   if (!Widget) {
     return (
@@ -29,8 +26,7 @@ export const PageEngineRenderWidget: FC<PageEngineRenderWidgetProps> = memo(asyn
 
   for (const key in widgetData) {
     const anyWidgetValue: unknown | CmsWidgetReference = widgetData[key];
-    if ((anyWidgetValue as CmsWidgetReference).widget) {
-      //means inner widget
+    if ((anyWidgetValue as CmsWidgetReference)?.widget) {
       widgetData[key] = (
         <PageEngineRenderWidget cmsWidgetReference={anyWidgetValue as CmsWidgetReference} />
       );

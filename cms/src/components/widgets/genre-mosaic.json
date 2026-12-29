@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_widgets_genre_mosaics",
+  "info": {
+    "displayName": "GenreMosaic"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "hrefTemplate": {
+      "type": "string",
+      "default": "/portal/catalog?genre=:id"
+    }
+  },
+  "config": {}
+}

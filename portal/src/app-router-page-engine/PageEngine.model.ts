@@ -7,12 +7,14 @@ export interface CmsPage {
    * "/product/:id"
    */
   urlPattern: string;
-  headerWidget: CmsWidgetReference;
+  headerWidget?: CmsWidgetReference;
+  footerWidget?: CmsWidgetReference;
   contentZone: CmsWidgetReference[];
 }
 
 export interface CmsWidgetReference {
   name: string;
+  colSpan?: number;
   widget: CmsWidget[];
 }
 

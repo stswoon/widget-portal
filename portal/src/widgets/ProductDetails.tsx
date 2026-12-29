@@ -1,67 +1,111 @@
 import { FC, memo } from "react";
-import { ProductDto } from "@/models/product.model";
-import { ROUTES } from "@/constants/routes.const";
-import { Box, Container, Stack, Typography } from "@mui/material";
-import { HtmlWidget } from "@/widgets/HtmlWidget";
-import { BuyButton } from "@/components/BuyButton";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { Badge } from "@/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ProductPurchase, ProductSysReqs } from "@/components/ProductPurchase";
+import { ProductDto } from "@/models/product.model";
+import { ROUTES } from "@/constants/routes.const";
+import { resolveAssetUrl } from "@/lib/assets";
 
 interface ProductDetailsProps {
-  name: string;
+  id?: string;
+  name?: string;
 }
 
-export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ name }) => {
-  const productData: ProductDto | undefined = await getProductDetails(name);
+function pickProductId(id?: string, name?: string): string | undefined {
+  const candidates = [id, name].filter(
+    (value): value is string => typeof value === "string" && value.length > 0 && value !== ":id"
+  );
+  return candidates.find((value) => Number.isNaN(Number(value))) ?? candidates[0];
+}
 
-  const productImgSrc = productData?.imgSrc
-    ? ROUTES.productImg(productData?.imgSrc)
-    : ROUTES.defaultProductImg;
+async function getProductDetails(id: string): Promise<ProductDto | undefined> {
+  const res = await fetch(ROUTES.product(id));
+  if (!res.ok) {
+    return undefined;
+  }
+  const data = await res.json();
+  if (Array.isArray(data)) {
+    return data[0];
+  }
+  return data as ProductDto;
+}
 
-  if (!productData) {
+export const ProductDetails: FC<ProductDetailsProps> = memo(async ({ id, name }) => {
+  const productId = pickProductId(id, name);
+  if (!productId) {
     notFound();
-    // return <div className="taProductDetails">Product not found</div>;
   }
 
-  if (productData.name === "Asus Error") {
-    throw new Error("Special product to test errors from widgets on next portal");
+  const product = await getProductDetails(productId);
+  if (!product) {
+    notFound();
   }
+
+  const imgSrc = resolveAssetUrl(product.img);
 
   return (
-    <Container maxWidth="xl" className="taProductDetails">
-      <Stack gap={4}>
-        <Stack gap={4} direction="row">
-          <Image
-            src={productImgSrc}
-            alt={productData.name}
-            height={300}
-            width={250}
-            priority={true}
-          />
+    <div className="taProductDetails flex flex-col gap-6">
+      <h1 className="text-[clamp(1.8rem,4vw,2.4rem)] font-extrabold tracking-tight">
+        Купить ключ {product.name}
+      </h1>
 
-          <Box>
-            <Typography variant="h3">{productData.name}</Typography>
-            <Typography variant="body1">{productData.description}</Typography>
-            <Stack alignItems="center" paddingTop={4}>
-              <BuyButton productName={productData.name} />
-            </Stack>
-          </Box>
-        </Stack>
+      <div className="grid grid-cols-1 gap-4 min-[901px]:grid-cols-12">
+        <div className="flex flex-col gap-4 min-[901px]:col-span-6">
+          <div className="relative min-h-[280px] overflow-hidden rounded-[calc(var(--radius)+0.25rem)] aspect-video">
+            <Image src={imgSrc} alt={product.name} fill unoptimized priority className="object-cover" />
+            {product.badge ? (
+              <Badge className="absolute top-3 left-3" variant="secondary">
+                {product.badge}
+              </Badge>
+            ) : null}
+          </div>
+          <Card className="glass">
+            <CardHeader>
+              <CardTitle>О ключе</CardTitle>
+            </CardHeader>
+            <CardContent className="flex flex-col gap-2">
+              <div>
+                Дата выхода: <strong>{product.meta.release}</strong>
+              </div>
+              <div>
+                Способ покупки: <strong>Ключ</strong>
+              </div>
+              <div>
+                Доступность: <span className="text-success">в наличии</span>
+              </div>
+              <div>
+                Разработчик: <strong>{product.meta.dev}</strong>
+              </div>
+              <div>
+                Издатель: <strong>{product.meta.publisher}</strong>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+        <div className="min-[901px]:col-span-6">
+          <ProductPurchase product={product} />
+        </div>
+      </div>
 
-        {productData.fullDescription && <HtmlWidget content={productData.fullDescription} />}
-      </Stack>
-    </Container>
+      <div className="grid grid-cols-1 gap-4 min-[901px]:grid-cols-12">
+        <div className="min-[901px]:col-span-6">
+          <Card className="glass">
+            <CardHeader>
+              <CardTitle>Об игре</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-muted-foreground">{product.description}</p>
+            </CardContent>
+          </Card>
+        </div>
+        <div className="min-[901px]:col-span-6">
+          <ProductSysReqs product={product} />
+        </div>
+      </div>
+    </div>
   );
 });
 
 ProductDetails.displayName = "ProductDetails";
-
-async function getProductDetails(name: string): Promise<ProductDto> {
-  const res: ProductDto[] = await fetch(ROUTES.product(name)).then((res) => res.json());
-  if (res?.[0]?.name === "Google Pixel Loading") {
-    await sleep(1000); //for layout loading
-  }
-  return res[0];
-}
-
-const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));

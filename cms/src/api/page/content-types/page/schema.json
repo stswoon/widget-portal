@@ -21,6 +21,11 @@
       "relation": "oneToOne",
       "target": "api::widget-instance.widget-instance"
     },
+    "footerWidget": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::widget-instance.widget-instance"
+    },
     "contentZone": {
       "type": "relation",
       "relation": "oneToMany",

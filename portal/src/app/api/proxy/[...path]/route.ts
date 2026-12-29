@@ -5,18 +5,19 @@ interface RouteContext {
 }
 
 export async function POST(req: NextRequest, context: RouteContext) {
-  return REQUEST("POST", req, context)
+  return REQUEST("POST", req, context);
 }
 
 export async function GET(req: NextRequest, context: RouteContext) {
-  return REQUEST("GET", req, context)
+  return REQUEST("GET", req, context);
 }
 
 async function REQUEST(method: "POST" | "GET", req: NextRequest, context: RouteContext) {
   const path = (await context.params).path.join("/");
-  // const searchParams = req.nextUrl.searchParams.toString();
   const searchParams = customSearchParamsToString(req.nextUrl.searchParams);
-  console.log(`ProxyHandler::from=${path}${searchParams ? "?" + searchParams : ""}, method=${method}`);
+  console.log(
+    `ProxyHandler::from=${path}${searchParams ? "?" + searchParams : ""}, method=${method}`
+  );
 
   let target: string | undefined;
   if (path.startsWith("cms/")) {
@@ -37,18 +38,39 @@ async function REQUEST(method: "POST" | "GET", req: NextRequest, context: RouteC
 
   console.log(`ProxyHandler::to=${target}`);
 
+  const headers = new Headers();
+  const authorization = req.headers.get("authorization");
+  const contentType = req.headers.get("content-type");
+  if (authorization) {
+    headers.set("authorization", authorization);
+  }
+  if (contentType) {
+    headers.set("content-type", contentType);
+  }
+
   const fetchOptions: RequestInit = {
     method: method,
-    headers: req.headers
-  }
+    headers
+  };
   if (method === "POST") {
     const body = await req.json();
     fetchOptions.body = JSON.stringify(body);
+    headers.set("content-type", "application/json");
   }
 
   const externalRes = await fetch(target, fetchOptions);
-  return new Response(externalRes.body, {
-    headers: externalRes.headers,
+  const responseHeaders = new Headers();
+  const pass = ["content-type", "cache-control"];
+  for (const name of pass) {
+    const value = externalRes.headers.get(name);
+    if (value) {
+      responseHeaders.set(name, value);
+    }
+  }
+
+  const body = await externalRes.arrayBuffer();
+  return new Response(body, {
+    headers: responseHeaders,
     status: externalRes.status,
     statusText: externalRes.statusText
   });

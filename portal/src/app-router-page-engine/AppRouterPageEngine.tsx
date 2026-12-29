@@ -4,11 +4,13 @@ import { ROUTES } from "@/constants/routes.const";
 import { CmsPageResponse } from "@/app-router-page-engine/PageEngine.model";
 import { matchPage } from "@/app-router-page-engine/pageRender.util";
 import { PageEngineRenderWidget } from "@/app-router-page-engine/PageEngineRenderWidget";
-import { Box } from "@mui/material";
 import { notFound } from "next/navigation";
+import { colSpanClass } from "@/lib/col-span";
+import { cn } from "@/lib/utils";
 
 interface PageEngineProps {
   path: string;
+  searchParams?: Record<string, string>;
   customHelperComponent?: ReactNode;
 }
 
@@ -33,26 +35,43 @@ export const AppRouterPageEngine: FC<PageEngineProps> = memo(async (props) => {
 
   console.log(`AppRouterPageEngine::found page=${matchedPage.urlPattern}, urlParams=`, urlParams);
 
+  const widgetParams = { ...props.searchParams, ...urlParams };
+
   return (
-    <Box className="taAppRouterPageEngine">
+    <div className="taAppRouterPageEngine flex min-h-screen flex-col">
       {!!matchedPage.headerWidget && (
         <PageEngineRenderWidget
           cmsWidgetReference={matchedPage.headerWidget}
-          urlParams={urlParams}
+          urlParams={widgetParams}
         />
       )}
 
-      {matchedPage.contentZone.map((cmsWidgetReference) => {
-        return (
-          <PageEngineRenderWidget
-            key={cmsWidgetReference.name}
-            cmsWidgetReference={cmsWidgetReference}
-            urlParams={urlParams}
-            customHelperComponent={props.customHelperComponent}
-          />
-        );
-      })}
-    </Box>
+      <div className="page-container flex-1 pb-16">
+        <div className="grid grid-cols-12 gap-4">
+          {matchedPage.contentZone.map((cmsWidgetReference) => {
+            return (
+              <div
+                key={cmsWidgetReference.name}
+                className={cn("min-w-0", colSpanClass(cmsWidgetReference.colSpan))}
+              >
+                <PageEngineRenderWidget
+                  cmsWidgetReference={cmsWidgetReference}
+                  urlParams={widgetParams}
+                  customHelperComponent={props.customHelperComponent}
+                />
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {!!matchedPage.footerWidget && (
+        <PageEngineRenderWidget
+          cmsWidgetReference={matchedPage.footerWidget}
+          urlParams={widgetParams}
+        />
+      )}
+    </div>
   );
 });
 

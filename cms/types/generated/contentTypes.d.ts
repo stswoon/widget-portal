@@ -391,6 +391,10 @@ export interface ApiPagePage extends Struct.CollectionTypeSchema {
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    footerWidget: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::widget-instance.widget-instance'
+    >;
     headerWidget: Schema.Attribute.Relation<
       'oneToOne',
       'api::widget-instance.widget-instance'
@@ -420,6 +424,16 @@ export interface ApiWidgetInstanceWidgetInstance
     draftAndPublish: false;
   };
   attributes: {
+    colSpan: Schema.Attribute.Integer &
+      Schema.Attribute.Required &
+      Schema.Attribute.SetMinMax<
+        {
+          max: 12;
+          min: 1;
+        },
+        number
+      > &
+      Schema.Attribute.DefaultTo<12>;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -436,14 +450,20 @@ export interface ApiWidgetInstanceWidgetInstance
       Schema.Attribute.Private;
     widget: Schema.Attribute.DynamicZone<
       [
-        'widgets.product-widget',
-        'widgets.product-list',
-        'widgets.html-widget',
         'widgets.header-widget',
-        'widgets.splitter',
-        'widgets.banner-widget',
         'widgets.menu-widget',
+        'widgets.footer-widget',
+        'widgets.banner-widget',
+        'widgets.product-list',
+        'widgets.product-widget',
         'widgets.checkout-widget',
+        'widgets.genre-mosaic',
+        'widgets.steps-widget',
+        'widgets.cta-strip',
+        'widgets.breadcrumb-widget',
+        'widgets.faq-widget',
+        'widgets.html-widget',
+        'widgets.splitter',
       ]
     > &
       Schema.Attribute.Required &
