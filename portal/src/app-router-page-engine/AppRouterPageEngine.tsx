@@ -7,6 +7,7 @@ import { PageEngineRenderWidget } from "@/app-router-page-engine/PageEngineRende
 import { notFound } from "next/navigation";
 import { colSpanClass } from "@/lib/col-span";
 import { cn } from "@/lib/utils";
+import { PageTransition } from "@/components/PageTransition";
 
 interface PageEngineProps {
   path: string;
@@ -47,22 +48,24 @@ export const AppRouterPageEngine: FC<PageEngineProps> = memo(async (props) => {
       )}
 
       <div className="page-container flex-1 pb-16">
-        <div className="grid grid-cols-12 gap-4">
-          {matchedPage.contentZone.map((cmsWidgetReference) => {
-            return (
-              <div
-                key={cmsWidgetReference.name}
-                className={cn("min-w-0", colSpanClass(cmsWidgetReference.colSpan))}
-              >
-                <PageEngineRenderWidget
-                  cmsWidgetReference={cmsWidgetReference}
-                  urlParams={widgetParams}
-                  customHelperComponent={props.customHelperComponent}
-                />
-              </div>
-            );
-          })}
-        </div>
+        <PageTransition>
+          <div className="grid grid-cols-12 gap-4">
+            {matchedPage.contentZone.map((cmsWidgetReference) => {
+              return (
+                <div
+                  key={cmsWidgetReference.name}
+                  className={cn("min-w-0", colSpanClass(cmsWidgetReference.colSpan))}
+                >
+                  <PageEngineRenderWidget
+                    cmsWidgetReference={cmsWidgetReference}
+                    urlParams={widgetParams}
+                    customHelperComponent={props.customHelperComponent}
+                  />
+                </div>
+              );
+            })}
+          </div>
+        </PageTransition>
       </div>
 
       {!!matchedPage.footerWidget && (

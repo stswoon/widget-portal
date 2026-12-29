@@ -14,8 +14,8 @@ export const CartBadge: FC = memo(() => {
   return (
     <Button
       variant="ghost"
-      size="icon"
-      className="taCartBadge glass relative"
+      size="icon-lg"
+      className="taCartBadge glass relative rounded-full"
       render={<Link href={LINKS.checkout} aria-label="Корзина" />}
       nativeButton={false}
     >

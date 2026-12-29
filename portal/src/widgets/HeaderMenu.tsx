@@ -55,17 +55,25 @@ export const HeaderMenu: FC<HeaderMenuProps> = memo(({ menu }) => {
   return (
     <>
       <NavigationMenu className="hidden min-[901px]:flex">
-        <NavigationMenuList>
-          {items.map(({ url, title }) => (
-            <NavigationMenuItem key={url}>
-              <NavigationMenuLink
-                render={<Link href={url} />}
-                className={cn(isActivePath(pathname, url) && "bg-muted")}
-              >
-                {title}
-              </NavigationMenuLink>
-            </NavigationMenuItem>
-          ))}
+        <NavigationMenuList className="gap-[1.35rem]">
+          {items.map(({ url, title }) => {
+            const active = isActivePath(pathname, url);
+            return (
+              <NavigationMenuItem key={url}>
+                <NavigationMenuLink
+                  render={<Link href={url} />}
+                  className={cn(
+                    "rounded-none bg-transparent p-0 text-[0.95rem] font-semibold hover:bg-transparent focus:bg-transparent data-active:bg-transparent",
+                    active
+                      ? "text-foreground font-extrabold"
+                      : "text-foreground/75 hover:text-foreground"
+                  )}
+                >
+                  {title}
+                </NavigationMenuLink>
+              </NavigationMenuItem>
+            );
+          })}
         </NavigationMenuList>
       </NavigationMenu>
 
@@ -83,7 +91,7 @@ export const HeaderMenu: FC<HeaderMenuProps> = memo(({ menu }) => {
               <Button
                 key={url}
                 variant={isActivePath(pathname, url) ? "secondary" : "ghost"}
-                className="justify-start"
+                className="justify-start font-semibold"
                 render={<Link href={url} />}
                 nativeButton={false}
               >

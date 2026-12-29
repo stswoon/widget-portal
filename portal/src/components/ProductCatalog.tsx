@@ -1,18 +1,27 @@
 "use client";
 
 import { FC, memo, useMemo, useState } from "react";
-import { SearchIcon } from "lucide-react";
-import { Gamepad2Icon } from "lucide-react";
+import { Gamepad2Icon, SearchIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { InputGroup, InputGroupAddon, InputGroupButton, InputGroupInput } from "@/components/ui/input-group";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { Field, FieldLabel } from "@/components/ui/field";
+import { Select, SelectContent, SelectGroup, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@/components/ui/empty";
 import { ProductCard } from "@/components/ProductCard";
 import { GenreDto, ProductDto } from "@/models/product.model";
 import { filterProducts } from "@/lib/catalog";
 import { colSpanClass } from "@/lib/col-span";
 import { cn } from "@/lib/utils";
+
+const SORT_ITEMS = [
+  { label: "По названию", value: "name" },
+  { label: "Сначала дешёвые", value: "price-asc" },
+  { label: "Сначала дорогие", value: "price-desc" }
+];
+
+const GENRE_CHIP =
+  "glass h-[3.35rem] w-full rounded-[var(--radius)] border-white/50 bg-white/10 font-bold text-foreground hover:bg-white/45 hover:text-foreground data-pressed:!border-white/40 data-pressed:!bg-primary data-pressed:!text-white data-pressed:shadow-[inset_0_1px_0_hsl(0_0%_100%_/_0.22),0_10px_22px_hsl(199_90%_40%_/_0.28)] data-pressed:hover:!bg-primary data-pressed:hover:!text-white aria-pressed:!border-white/40 aria-pressed:!bg-primary aria-pressed:!text-white";
 
 interface ProductCatalogProps {
   title?: string;
@@ -56,20 +65,20 @@ export const ProductCatalog: FC<ProductCatalogProps> = memo(
 
     return (
       <section className="taProductCatalog flex flex-col gap-4">
-        <div className="flex flex-col gap-3 min-[901px]:flex-row min-[901px]:items-center min-[901px]:justify-between">
-          {title ? <h2 className="text-xl font-extrabold tracking-tight">{title}</h2> : null}
+        <div className="mt-2 grid items-center gap-5 min-[901px]:grid-cols-[auto_1fr]">
+          {title ? <h2 className="text-[1.4rem] font-extrabold tracking-tight">{title}</h2> : null}
           {showSearch ? (
             <form
-              className="min-w-[min(24rem,100%)]"
+              className="min-w-0"
               onSubmit={(e) => {
                 e.preventDefault();
                 setShown(pageSize);
               }}
               role="search"
             >
-              <InputGroup className="glass">
+              <InputGroup className="glass h-[3.15rem] rounded-full px-2">
                 <InputGroupAddon>
-                  <InputGroupButton type="submit" size="icon-xs" aria-label="Найти">
+                  <InputGroupButton type="submit" size="icon-sm" aria-label="Найти" className="text-primary">
                     <SearchIcon />
                   </InputGroupButton>
                 </InputGroupAddon>
@@ -97,12 +106,16 @@ export const ProductCatalog: FC<ProductCatalogProps> = memo(
                 setShown(pageSize);
               }
             }}
-            spacing={2}
-            className="flex max-w-full flex-wrap"
+            spacing={3}
+            className="mt-1 grid w-full max-w-full grid-cols-[repeat(auto-fill,minmax(9.5rem,1fr))] gap-3"
             variant="outline"
           >
             {genres.map((item) => (
-              <ToggleGroupItem key={item.id} value={item.id}>
+              <ToggleGroupItem
+                key={item.id}
+                value={item.id}
+                className={GENRE_CHIP}
+              >
                 {item.label}
               </ToggleGroupItem>
             ))}
@@ -110,24 +123,48 @@ export const ProductCatalog: FC<ProductCatalogProps> = memo(
         ) : null}
 
         {showSort ? (
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <Field>
-              <FieldLabel htmlFor="catalog-sort">Сортировать по</FieldLabel>
-              <select
-                id="catalog-sort"
-                className="h-8 rounded-lg border border-input bg-transparent px-2.5 text-sm"
+          <div className="text-muted-foreground mt-1 flex flex-wrap items-center justify-between gap-3 text-[0.95rem]">
+            <Field orientation="horizontal" className="w-auto items-center gap-2">
+              <FieldLabel htmlFor="catalog-sort" className="text-muted-foreground font-normal whitespace-nowrap">
+                Сортировать по:
+              </FieldLabel>
+              <Select
+                items={SORT_ITEMS}
                 value={sort}
-                onChange={(e) => {
-                  setSort(e.target.value);
-                  setShown(pageSize);
+                onValueChange={(value) => {
+                  if (value) {
+                    setSort(value);
+                    setShown(pageSize);
+                  }
                 }}
               >
-                <option value="name">По названию</option>
-                <option value="price-asc">Сначала дешёвые</option>
-                <option value="price-desc">Сначала дорогие</option>
-              </select>
+                <SelectTrigger
+                  id="catalog-sort"
+                  size="sm"
+                  className="h-9 min-w-[13.5rem] rounded-[var(--radius)] border-white/70 bg-white/75 px-3 text-[0.95rem] font-extrabold text-foreground shadow-[inset_0_1px_0_hsl(0_0%_100%_/_0.9)] hover:bg-white dark:bg-white/75 dark:hover:bg-white"
+                >
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent
+                  align="start"
+                  alignItemWithTrigger={false}
+                  className="min-w-[13.5rem] rounded-xl p-1 shadow-lg ring-1 ring-black/8"
+                >
+                  <SelectGroup>
+                    {SORT_ITEMS.map((item) => (
+                      <SelectItem
+                        key={item.value}
+                        value={item.value}
+                        className="rounded-lg py-2 font-semibold data-highlighted:bg-primary/12 data-highlighted:text-foreground data-selected:text-primary"
+                      >
+                        {item.label}
+                      </SelectItem>
+                    ))}
+                  </SelectGroup>
+                </SelectContent>
+              </Select>
             </Field>
-            <span className="text-muted-foreground text-sm">
+            <span className="text-[0.92rem]">
               {Math.min(shown, filtered.length)} из {filtered.length}
             </span>
           </div>

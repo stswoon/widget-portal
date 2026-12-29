@@ -16,6 +16,9 @@ interface ProductPurchaseProps {
   product: ProductDto;
 }
 
+const CHIP_TOGGLE =
+  "rounded-full px-3.5 py-2 text-[0.8rem] font-extrabold tracking-wide data-pressed:border-white/40 data-pressed:bg-primary/90 data-pressed:text-white aria-pressed:border-white/40 aria-pressed:bg-primary/90 aria-pressed:text-white";
+
 export const ProductPurchase: FC<ProductPurchaseProps> = memo(({ product }) => {
   const router = useRouter();
   const [launcher, setLauncher] = useState(product.launchers[0] ?? "Steam");
@@ -54,7 +57,7 @@ export const ProductPurchase: FC<ProductPurchaseProps> = memo(({ product }) => {
                 variant="outline"
               >
                 {product.launchers.map((item) => (
-                  <ToggleGroupItem key={item} value={item}>
+                  <ToggleGroupItem key={item} value={item} className={CHIP_TOGGLE}>
                     {item.toUpperCase()}
                   </ToggleGroupItem>
                 ))}
@@ -69,7 +72,7 @@ export const ProductPurchase: FC<ProductPurchaseProps> = memo(({ product }) => {
                 variant="outline"
               >
                 {product.regions.map((item) => (
-                  <ToggleGroupItem key={item} value={item}>
+                  <ToggleGroupItem key={item} value={item} className={CHIP_TOGGLE}>
                     {item.toUpperCase()}
                   </ToggleGroupItem>
                 ))}
@@ -85,7 +88,7 @@ export const ProductPurchase: FC<ProductPurchaseProps> = memo(({ product }) => {
                 variant="outline"
               >
                 {product.editions.map((item) => (
-                  <ToggleGroupItem key={item} value={item}>
+                  <ToggleGroupItem key={item} value={item} className={CHIP_TOGGLE}>
                     {item.toUpperCase()}
                   </ToggleGroupItem>
                 ))}

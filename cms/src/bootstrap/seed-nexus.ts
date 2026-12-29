@@ -307,7 +307,7 @@ export async function seedNexus(strapi: Core.Strapi) {
       {
         __component: 'widgets.cta-strip',
         title: '18+ игр в каталоге',
-        text: 'Подгружаем по 9 — листай, фильтруй по жанру, покупай ключ.',
+        text: 'Листай, фильтруй по жанру, покупай ключ.',
         ctaLabel: 'Перейти в каталог',
         ctaHref: '/portal/catalog',
       },
@@ -420,7 +420,7 @@ export async function seedNexus(strapi: Core.Strapi) {
       {
         __component: 'widgets.html-widget',
         content:
-          'Как устроены ключи, регионы и активация. Кабинета нет — после оплаты код сразу на экране.',
+          '# Поддержка\n\nКак устроены ключи, регионы и активация. Кабинета нет — после оплаты код сразу на экране.',
       },
     ],
   });
