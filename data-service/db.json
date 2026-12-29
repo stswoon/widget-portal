@@ -1431,6 +1431,50 @@
       "edition": "Standard",
       "email": "demo@nexus.local",
       "key": "NEXUS-02DC-FIWC-OCZG"
+    },
+    {
+      "id": "e23e",
+      "productId": "crown-of-stars",
+      "name": "Crown of Stars",
+      "price": 2299,
+      "launcher": "Steam",
+      "region": "Global",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-MSMN-ADCW-MFNS"
+    },
+    {
+      "id": "385a",
+      "productId": "elden-ring",
+      "name": "ELDEN RING",
+      "price": 2499,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-VKZD-LJD5-VBGC"
+    },
+    {
+      "id": "1825",
+      "productId": "long-haul",
+      "name": "Long Haul",
+      "price": 749,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-M4FB-K830-OYIR"
+    },
+    {
+      "id": "36e7",
+      "productId": "ward-protocol",
+      "name": "Ward Protocol",
+      "price": 1099,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-7KVC-8YPN-R5M7"
     }
   ]
 }

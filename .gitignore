@@ -12,3 +12,4 @@
 /cms/node_modules.dead
 /cms/dist
 /portal/routes.txt
+/portal/tsconfig.tsbuildinfo
