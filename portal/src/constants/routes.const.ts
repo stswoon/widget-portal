@@ -9,6 +9,8 @@ export const ROUTES = {
   productImg: (imgSrc: string) => urlJoin("/api/proxy/data", imgSrc),
   product: (id: string) => `${SELF}/api/proxy/data/products/${encodeURIComponent(id)}`,
   cmsPages: `${SELF}/api/proxy/cms/api/pages?pLevel`,
+  cmsWidgetInstance: (documentId: string) =>
+    `${SELF}/api/proxy/cms/api/widget-instances/${encodeURIComponent(documentId)}?pLevel`,
   postOrder: `/api/proxy/data/orders`,
   getOrder: (id: string) => `/api/proxy/data/orders/${id}`
 };
