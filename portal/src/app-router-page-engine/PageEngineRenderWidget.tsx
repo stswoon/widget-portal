@@ -50,7 +50,7 @@ export const PageEngineRenderWidget: FC<PageEngineRenderWidgetProps> = memo(asyn
 
   if (!hasWidgetComponent(cmsWidgetReference)) {
     return (
-      <div className="taPageRendererWidget">
+      <div className="taPageRendererWidget h-full">
         <AlertError
           message={`Failed to load widget with name "${props.cmsWidgetReference.name}"`}
         />
@@ -67,7 +67,7 @@ export const PageEngineRenderWidget: FC<PageEngineRenderWidgetProps> = memo(asyn
 
   if (!Widget) {
     return (
-      <div className="taPageRendererWidget">
+      <div className="taPageRendererWidget h-full">
         <AlertError message={`Widget not found: ${componentName ?? "unknown"}`} />
       </div>
     );
@@ -91,7 +91,7 @@ export const PageEngineRenderWidget: FC<PageEngineRenderWidgetProps> = memo(asyn
   };
 
   return (
-    <div className="taPageRendererWidget">
+    <div className="taPageRendererWidget h-full">
       <SkipNotFoundErrorBoundary
         fallback={
           <AlertError

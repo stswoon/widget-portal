@@ -12,6 +12,7 @@ import { ProductList } from "@/widgets/ProductList";
 import { ProductDetails } from "@/widgets/ProductDetails";
 import { Banner } from "@/widgets/Banner";
 import { Checkout } from "@/widgets/Checkout";
+import { CheckoutSummary } from "@/widgets/CheckoutSummary";
 import { GenreMosaic } from "@/widgets/GenreMosaic";
 import { FaqWidget } from "@/widgets/FaqWidget";
 
@@ -28,6 +29,7 @@ export const registerPageRenderWidgets = () => {
   PAGE_ENGINE_REGISTER.register("widgets.product-widget", ProductDetails);
   PAGE_ENGINE_REGISTER.register("widgets.banner-widget", Banner);
   PAGE_ENGINE_REGISTER.register("widgets.checkout-widget", Checkout);
+  PAGE_ENGINE_REGISTER.register("widgets.checkout-summary", CheckoutSummary);
   PAGE_ENGINE_REGISTER.register("widgets.genre-mosaic", GenreMosaic);
   PAGE_ENGINE_REGISTER.register("widgets.faq-widget", FaqWidget);
 };

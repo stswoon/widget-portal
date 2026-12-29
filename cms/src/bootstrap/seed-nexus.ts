@@ -23,7 +23,9 @@ const NAMES = {
   productBreadcrumb: 'nexus-product-breadcrumb',
   productDetails: 'nexus-product-details',
   checkoutBreadcrumb: 'nexus-checkout-breadcrumb',
+  checkoutHeading: 'nexus-checkout-heading',
   checkout: 'nexus-checkout',
+  checkoutSummary: 'nexus-checkout-summary',
   supportBreadcrumb: 'nexus-support-breadcrumb',
   supportLead: 'nexus-support-lead',
   supportFaq: 'nexus-support-faq',
@@ -390,13 +392,35 @@ export async function seedNexus(strapi: Core.Strapi) {
     ],
   });
 
+  const checkoutHeading = await upsertWidget(strapi, {
+    name: NAMES.checkoutHeading,
+    widget: [
+      {
+        __component: 'widgets.html-widget',
+        content: '# Оформление заказа',
+      },
+    ],
+  });
+
   const checkout = await upsertWidget(strapi, {
     name: NAMES.checkout,
+    colSpan: 8,
     widget: [
       {
         __component: 'widgets.checkout-widget',
         emailPrefill: 'demo@nexus.local',
         payMethods: ['card', 'sbp'],
+      },
+    ],
+  });
+
+  const checkoutSummary = await upsertWidget(strapi, {
+    name: NAMES.checkoutSummary,
+    colSpan: 4,
+    widget: [
+      {
+        __component: 'widgets.checkout-summary',
+        title: 'Заказ',
       },
     ],
   });
@@ -500,7 +524,12 @@ export async function seedNexus(strapi: Core.Strapi) {
   await upsertPage(strapi, {
     urlPattern: '/checkout',
     ...chrome,
-    contentDocumentIds: [checkoutBreadcrumb.documentId, checkout.documentId],
+    contentDocumentIds: [
+      checkoutBreadcrumb.documentId,
+      checkoutHeading.documentId,
+      checkout.documentId,
+      checkoutSummary.documentId,
+    ],
   });
 
   await upsertPage(strapi, {

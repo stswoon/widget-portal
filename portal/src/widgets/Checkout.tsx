@@ -15,7 +15,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Skeleton } from "@/components/ui/skeleton";
 import { Spinner } from "@/components/ui/spinner";
 import { LINKS, ROUTES } from "@/constants/routes.const";
-import { formatPrice, makeKey, resolveAssetUrl } from "@/lib/assets";
+import { formatPrice, makeKey } from "@/lib/assets";
 import { setCart, useCart } from "@/lib/cart";
 import { parseCmsJson } from "@/lib/cms-json";
 import { cn } from "@/lib/utils";
@@ -71,7 +71,6 @@ export const Checkout: FC<CheckoutProps> = memo(({ emailPrefill = "demo@nexus.lo
   if (!ready) {
     return (
       <div className="taCheckout flex flex-col gap-4">
-        <Skeleton className="h-10 w-64" />
         <Skeleton className="h-64 w-full" />
       </div>
     );
@@ -185,81 +184,52 @@ export const Checkout: FC<CheckoutProps> = memo(({ emailPrefill = "demo@nexus.lo
   };
 
   return (
-    <div className="taCheckout flex flex-col gap-[1.1rem]">
-      <h1 className="text-[clamp(1.8rem,4vw,2.4rem)] font-extrabold tracking-tight">Оформление заказа</h1>
-      <div className="grid grid-cols-1 items-stretch gap-4 min-[901px]:grid-cols-[1.1fr_0.9fr]">
-        <Card className={CARD}>
-          <CardHeader>
-            <CardTitle className={CARD_TITLE}>Доставка на почту</CardTitle>
-            <CardDescription>Физической доставки нет — только цифровой код.</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <form onSubmit={onPay}>
-              <FieldGroup>
-                <Field>
-                  <FieldLabel htmlFor="email" className={FIELD_LABEL}>
-                    Email
-                  </FieldLabel>
-                  <Input
-                    id="email"
-                    type="email"
-                    required
-                    placeholder="you@mail.ru"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="glass h-12 rounded-[calc(var(--radius)-0.4rem)] px-[0.9rem] text-base md:text-base"
-                  />
-                </Field>
-                <Field>
-                  <FieldLabel className={FIELD_LABEL}>Способ оплаты</FieldLabel>
-                  <ToggleGroup
-                    value={[pay]}
-                    onValueChange={(value) => value[0] && setPay(value[0])}
-                    spacing={2}
-                    variant="outline"
-                    className="flex-wrap"
-                  >
-                    {methods.map((method) => (
-                      <ToggleGroupItem key={method.id} value={method.id} className={CHIP_TOGGLE}>
-                        {method.label}
-                      </ToggleGroupItem>
-                    ))}
-                  </ToggleGroup>
-                </Field>
-                <Button className={CTA_BTN} type="submit" disabled={submitting}>
-                  {submitting ? <Spinner data-icon="inline-start" /> : null}
-                  Оплатить {formatPrice(cart!.price)}
-                </Button>
-              </FieldGroup>
-            </form>
-          </CardContent>
-        </Card>
-        <Card className={CARD}>
-          <CardHeader>
-            <CardTitle className={CARD_TITLE}>Заказ</CardTitle>
-          </CardHeader>
-          <CardContent className="flex flex-col gap-3">
-            <div className="flex items-center gap-[0.9rem]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={resolveAssetUrl(cart!.img)}
-                alt=""
-                className="h-[2.8rem] w-[4.5rem] shrink-0 rounded-[0.7rem] object-cover"
+    <Card className={cn("taCheckout", CARD)}>
+      <CardHeader>
+        <CardTitle className={CARD_TITLE}>Доставка на почту</CardTitle>
+        <CardDescription>Физической доставки нет — только цифровой код.</CardDescription>
+      </CardHeader>
+      <CardContent>
+        <form onSubmit={onPay}>
+          <FieldGroup>
+            <Field>
+              <FieldLabel htmlFor="email" className={FIELD_LABEL}>
+                Email
+              </FieldLabel>
+              <Input
+                id="email"
+                type="email"
+                required
+                placeholder="you@mail.ru"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="glass h-12 rounded-[calc(var(--radius)-0.4rem)] px-[0.9rem] text-base md:text-base"
               />
-              <div className="min-w-0">
-                <strong className="block">{cart!.name}</strong>
-                <div className="text-muted-foreground mt-[0.2rem] text-sm">
-                  {cart!.launcher} · {cart!.region} · {cart!.edition}
-                </div>
-              </div>
-            </div>
-            <p className="mt-[1.1rem] text-[2rem] leading-none font-extrabold tracking-tight">
-              {formatPrice(cart!.price)}
-            </p>
-          </CardContent>
-        </Card>
-      </div>
-    </div>
+            </Field>
+            <Field>
+              <FieldLabel className={FIELD_LABEL}>Способ оплаты</FieldLabel>
+              <ToggleGroup
+                value={[pay]}
+                onValueChange={(value) => value[0] && setPay(value[0])}
+                spacing={2}
+                variant="outline"
+                className="flex-wrap"
+              >
+                {methods.map((method) => (
+                  <ToggleGroupItem key={method.id} value={method.id} className={CHIP_TOGGLE}>
+                    {method.label}
+                  </ToggleGroupItem>
+                ))}
+              </ToggleGroup>
+            </Field>
+            <Button className={CTA_BTN} type="submit" disabled={submitting}>
+              {submitting ? <Spinner data-icon="inline-start" /> : null}
+              Оплатить {formatPrice(cart!.price)}
+            </Button>
+          </FieldGroup>
+        </form>
+      </CardContent>
+    </Card>
   );
 });
 

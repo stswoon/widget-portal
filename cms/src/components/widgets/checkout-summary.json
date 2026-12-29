@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_widgets_checkout_summaries",
+  "info": {
+    "displayName": "CheckoutSummary"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": "Заказ"
+    }
+  },
+  "config": {}
+}

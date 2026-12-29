@@ -26,6 +26,17 @@ export interface WidgetsBreadcrumbWidget extends Struct.ComponentSchema {
   };
 }
 
+export interface WidgetsCheckoutSummary extends Struct.ComponentSchema {
+  collectionName: 'components_widgets_checkout_summaries';
+  info: {
+    displayName: 'CheckoutSummary';
+  };
+  attributes: {
+    title: Schema.Attribute.String &
+      Schema.Attribute.DefaultTo<'\u0417\u0430\u043A\u0430\u0437'>;
+  };
+}
+
 export interface WidgetsCheckoutWidget extends Struct.ComponentSchema {
   collectionName: 'components_widgets_checkout_widgets';
   info: {
@@ -186,6 +197,7 @@ declare module '@strapi/strapi' {
     export interface ComponentSchemas {
       'widgets.banner-widget': WidgetsBannerWidget;
       'widgets.breadcrumb-widget': WidgetsBreadcrumbWidget;
+      'widgets.checkout-summary': WidgetsCheckoutSummary;
       'widgets.checkout-widget': WidgetsCheckoutWidget;
       'widgets.cta-strip': WidgetsCtaStrip;
       'widgets.faq-widget': WidgetsFaqWidget;

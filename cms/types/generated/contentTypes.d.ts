@@ -564,6 +564,7 @@ export interface ApiWidgetInstanceWidgetInstance
         'widgets.product-list',
         'widgets.product-widget',
         'widgets.checkout-widget',
+        'widgets.checkout-summary',
         'widgets.genre-mosaic',
         'widgets.steps-widget',
         'widgets.cta-strip',

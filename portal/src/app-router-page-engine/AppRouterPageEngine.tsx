@@ -54,7 +54,7 @@ export const AppRouterPageEngine: FC<PageEngineProps> = memo(async (props) => {
               return (
                 <div
                   key={cmsWidgetReference.name}
-                  className={cn("min-w-0", colSpanClass(cmsWidgetReference.colSpan))}
+                  className={cn("min-w-0 h-full", colSpanClass(cmsWidgetReference.colSpan))}
                 >
                   <PageEngineRenderWidget
                     cmsWidgetReference={cmsWidgetReference}
