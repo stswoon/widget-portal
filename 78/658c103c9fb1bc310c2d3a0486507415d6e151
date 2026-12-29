@@ -1,0 +1,50 @@
+portal/src/app-router-page-engine/AppRouterPageEngine.tsx
+  s_1892a916cc855a::t_d8edece4ba800e 57
+cms/src/api/widget-instance/content-types/widget-instance/schema.json
+  s_1892a916cc855a::t_1fa1a57ba32d87 35
+cms/src/components/widgets/checkout-summary.json
+  s_1892a916cc855a::t_5cf84f36528fd9 1-14
+portal/src/widgets/CheckoutSummary.tsx
+  s_1892a916cc855a::t_ee758fc59d1a93 1-61
+cms/types/generated/components.d.ts
+  s_1892a916cc855a::t_68ff3d9e25c0fd 29-38
+  s_f540e64b82cf4b::t_072d95c48bb25e 39,200
+portal/src/app-router-page-engine/PageEngineRenderWidget.tsx
+  s_1892a916cc855a::t_bcbcbecb2f71df 53,70,94
+portal/src/widgets/Checkout.tsx
+  s_1892a916cc855a::t_8e1716c5026821 18,187-206,208-232
+portal/src/utils/registerWidgets.util.tsx
+  s_1892a916cc855a::t_a7dd02f240a08e 32
+  s_1892a916cc855a::t_11d0b6d1b4d51c 15
+cms/src/bootstrap/seed-nexus.ts
+  s_1892a916cc855a::t_232bbbcfa8cd87 425,527-532
+  s_1892a916cc855a::t_d725a18eb4390a 26,28
+  s_1892a916cc855a::t_a0c974125e4081 395-404,407,417-424,426
+  s_f540e64b82cf4b::t_169603f833bb3d 427
+cms/types/generated/contentTypes.d.ts
+  s_1892a916cc855a::t_be22cf0f7db25e 567
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "78658c103c9fb1bc310c2d3a0486507415d6e151",
+  "prompts": {},
+  "sessions": {
+    "s_1892a916cc855a": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "9e9be4d4-255a-4ae8-bb31-5d5452f923ae",
+        "model": "grok-4.6"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    },
+    "s_f540e64b82cf4b": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d3ddfd620ffez2fbvj6oJUqgLx",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
