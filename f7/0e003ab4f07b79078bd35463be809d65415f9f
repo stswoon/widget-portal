@@ -1,0 +1,23 @@
+portal/src/components/ProductPurchase.tsx
+  s_20d6b6c9bd52f2::t_f07eaaa48154e5 98-101
+portal/src/widgets/ProductDetails.tsx
+  s_20d6b6c9bd52f2::t_23255c83489499 96,99
+  s_20d6b6c9bd52f2::t_8378c30e70f605 54-55,64,86,95,97-98,100-101
+  s_20d6b6c9bd52f2::t_a41500fe0ae26f 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f70e003ab4f07b79078bd35463be809d65415f9f",
+  "prompts": {},
+  "sessions": {
+    "s_20d6b6c9bd52f2": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6d7df577-b2f4-494a-9014-40d91995bf5f",
+        "model": "grok-4.6"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
