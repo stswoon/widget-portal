@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/html-widget</content-type>
+  <display-template>/templates/web/components/html-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>5622</objectGroupId>
+  <objectId>5622ff68-a5c6-3793-3f46-0d2a6608d433</objectId>
+  <file-name>nexus-support-lead.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-support-lead</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-support-lead</name_s>
+  <colSpan_i>12</colSpan_i>
+  <content_t><![CDATA[# Поддержка
+
+Как устроены ключи, регионы и активация. Кабинета нет — после оплаты код сразу на экране.]]></content_t>
+</component>

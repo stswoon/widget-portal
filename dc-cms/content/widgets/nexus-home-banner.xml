@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/banner-widget</content-type>
+  <display-template>/templates/web/components/banner-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>6830</objectGroupId>
+  <objectId>68305ee9-f4f5-aa94-6853-95a5516fb81e</objectId>
+  <file-name>nexus-home-banner.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-home-banner</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-home-banner</name_s>
+  <colSpan_i>12</colSpan_i>
+  <image_s>/img/banner.jpg</image_s>
+  <kicker_s>Магазин ключей</kicker_s>
+  <title_s>Игра остаётся у тебя</title_s>
+  <text_t><![CDATA[Цифровые ключи для Steam, Epic, Ubisoft и Rockstar. Оплатил — активировал в своём лаунчере.]]></text_t>
+  <ctaLabel_s>Открыть каталог</ctaLabel_s>
+  <ctaHref_s>/portal/catalog</ctaHref_s>
+  <searchEnabled_b>true</searchEnabled_b>
+</component>

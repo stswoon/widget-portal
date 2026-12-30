@@ -1,0 +1,19 @@
+{
+  "name": "cms-adapter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "cms-adapter:start": "node src/index.js",
+    "test": "node --test test/dc-mapper.test.js test/app.test.js",
+    "cms-adapter:test": "node --test test/dc-mapper.test.js test/app.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}

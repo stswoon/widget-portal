@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/breadcrumb-widget</content-type>
+  <display-template>/templates/web/components/breadcrumb-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>d33a</objectGroupId>
+  <objectId>d33a70e9-9a48-0107-7104-eeb7bde6c2d0</objectId>
+  <file-name>nexus-checkout-breadcrumb.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-checkout-breadcrumb</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-checkout-breadcrumb</name_s>
+  <colSpan_i>12</colSpan_i>
+  <items_o item-list="true">
+    <item>
+      <label_s>Главная</label_s>
+      <href_s>/portal</href_s>
+    </item>
+    <item>
+      <label_s>Оформление</label_s>
+      <href_s></href_s>
+    </item>
+  </items_o>
+</component>

@@ -1,0 +1,27 @@
+{
+  "name": "nexus-product-details.xml",
+  "url": "/site/components/widgets/nexus-product-details.xml",
+  "descriptorUrl": "/site/components/widgets/nexus-product-details.xml",
+  "descriptorDom": {
+    "component": {
+      "content-type": "/component/product-widget",
+      "display-template": "/templates/web/components/product-widget.ftl",
+      "no-template-required": "true",
+      "merge-strategy": "inherit-levels",
+      "objectGroupId": "prd0",
+      "objectId": "prd00000-0000-4000-8000-000000000001",
+      "file-name": "nexus-product-details.xml",
+      "folder-name": null,
+      "internal-name": "nexus-product-details",
+      "createdDate": "2026-12-30T12:00:00.000Z",
+      "createdDate_dt": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+      "disabled": "false",
+      "name_s": "nexus-product-details",
+      "colSpan_i": "12",
+      "productName_s": ":id"
+    }
+  },
+  "folder": false
+}

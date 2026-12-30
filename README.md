@@ -92,6 +92,48 @@ User <-- Portal: HTML, CSS, JS
 @enduml
 ```
 
+## CMS adapter
+
+The portal does not talk to Strapi or DC Engine directly. Next.js proxies CMS calls through **cms-adapter** on port **3403**:
+
+```
+Portal (:3400) → cms-adapter (:3403) → Strapi (:3401)
+                                   ↘ DC Engine (:8080)
+```
+
+- `GET /api/proxy/cms/api/pages?pLevel` → `http://localhost:3403/api/pages?pLevel`
+- `GET /api/proxy/cms/api/widget-instances/:id` → `http://localhost:3403/api/widget-instances/:id`
+- `GET /api/proxy/cms/api/meta` → `{ provider, adminUrl }` (CMS header button uses `adminUrl`)
+
+Switch backend with `CMS_PROVIDER` on the adapter (default **`dc`**):
+
+| `CMS_PROVIDER` | Backend | Admin UI |
+|---|---|---|
+| `dc` (default) | DC Engine at `http://localhost:8080` | Studio at [http://localhost:8081/studio](http://localhost:8081/studio) |
+| `strapi` | Strapi at `http://localhost:3401` | Strapi admin at `http://localhost:3401` |
+
+Example:
+
+```bash
+# DC Engine (default)
+CMS_PROVIDER=dc npm run serve:all
+
+# Strapi
+CMS_PROVIDER=strapi npm run serve:all
+```
+
+DC Engine is not started by this repo. Start **all-in-one-master** docker compose, then seed widget-portal content types:
+
+```bash
+# from all-in-one-master
+docker compose up -d
+
+# from widget-portal
+node dc-cms/seed.mjs
+```
+
+`npm run serve:all` / `start:all` still start Strapi on 3401 (alongside data-service on 3402, cms-adapter on 3403, and the portal on 3400).
+
 ## Plan
 
 * [x] next, standalone, mui, prettier
@@ -137,7 +179,7 @@ docker build and expose 3 port + 1 for 80
 
 ```
 docker build . -t widget-portal:v1
-docker run --rm --name widget-portal-container -p 8200:3400 -p 8201:3401 -p 8202:3402 -m 2048m widget-portal:v1
+docker run --rm --name widget-portal-container -p 8200:3400 -p 8201:3401 -p 8202:3402 -p 8203:3403 -m 2048m widget-portal:v1
 ```
 
 Used `standalone` mode because it save memory very much.

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/cta-strip</content-type>
+  <display-template>/templates/web/components/cta-strip.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>dc4f</objectGroupId>
+  <objectId>dc4fc801-8a7f-b45e-a863-b440985fb800</objectId>
+  <file-name>nexus-home-cta.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-home-cta</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-home-cta</name_s>
+  <colSpan_i>12</colSpan_i>
+  <title_s>18+ игр в каталоге</title_s>
+  <text_t><![CDATA[Листай, фильтруй по жанру, покупай ключ.]]></text_t>
+  <ctaLabel_s>Перейти в каталог</ctaLabel_s>
+  <ctaHref_s>/portal/catalog</ctaHref_s>
+</component>

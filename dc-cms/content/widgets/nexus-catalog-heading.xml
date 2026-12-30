@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/html-widget</content-type>
+  <display-template>/templates/web/components/html-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>06c6</objectGroupId>
+  <objectId>06c693af-d0f7-53c8-c4b6-77460a82f017</objectId>
+  <file-name>nexus-catalog-heading.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-catalog-heading</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-catalog-heading</name_s>
+  <colSpan_i>12</colSpan_i>
+  <content_t><![CDATA[# Купить ключи игр для ПК]]></content_t>
+</component>

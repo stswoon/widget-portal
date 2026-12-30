@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/steps-widget</content-type>
+  <display-template>/templates/web/components/steps-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>754c</objectGroupId>
+  <objectId>754c1fb3-61bd-91c7-5173-6b53f66d5d7d</objectId>
+  <file-name>nexus-home-step-launcher.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-home-step-launcher</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-home-step-launcher</name_s>
+  <colSpan_i>4</colSpan_i>
+  <title_s>Свой лаунчер</title_s>
+  <text_t><![CDATA[Steam, Epic, Ubisoft Connect или Rockstar. Ключ привязывается к тебе.]]></text_t>
+  <emoji_s>🎮</emoji_s>
+</component>

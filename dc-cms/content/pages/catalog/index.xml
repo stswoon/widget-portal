@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <content-type>/page/nexus</content-type>
+  <display-template>/templates/web/nexus.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>7e1c</objectGroupId>
+  <objectId>7e1c893d-9821-4e88-3ca3-fce0033646ad</objectId>
+  <file-name>index.xml</file-name>
+  <folder-name>catalog</folder-name>
+  <internal-name>Catalog</internal-name>
+  <navLabel>Catalog</navLabel>
+  <placeInNav>false</placeInNav>
+  <orderDefault_f>-1</orderDefault_f>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <urlPattern_s>/catalog</urlPattern_s>
+  <headerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-header.xml</key>
+      <value>nexus-header</value>
+      <include>/site/components/widgets/nexus-header.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </headerWidget_o>
+  <footerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-footer.xml</key>
+      <value>nexus-footer</value>
+      <include>/site/components/widgets/nexus-footer.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </footerWidget_o>
+  <contentZone_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-catalog-breadcrumb.xml</key>
+      <value>nexus-catalog-breadcrumb</value>
+      <include>/site/components/widgets/nexus-catalog-breadcrumb.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-catalog-heading.xml</key>
+      <value>nexus-catalog-heading</value>
+      <include>/site/components/widgets/nexus-catalog-heading.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-catalog-list.xml</key>
+      <value>nexus-catalog-list</value>
+      <include>/site/components/widgets/nexus-catalog-list.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </contentZone_o>
+</page>

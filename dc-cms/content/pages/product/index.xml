@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <content-type>/page/nexus</content-type>
+  <display-template>/templates/web/nexus.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>be4a</objectGroupId>
+  <objectId>be4a2bd5-f4e7-42e9-66c2-06efe2aabece</objectId>
+  <file-name>index.xml</file-name>
+  <folder-name>product</folder-name>
+  <internal-name>Product</internal-name>
+  <navLabel>Product</navLabel>
+  <placeInNav>false</placeInNav>
+  <orderDefault_f>-1</orderDefault_f>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <urlPattern_s>/product/:id</urlPattern_s>
+  <headerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-header.xml</key>
+      <value>nexus-header</value>
+      <include>/site/components/widgets/nexus-header.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </headerWidget_o>
+  <footerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-footer.xml</key>
+      <value>nexus-footer</value>
+      <include>/site/components/widgets/nexus-footer.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </footerWidget_o>
+  <contentZone_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-product-breadcrumb.xml</key>
+      <value>nexus-product-breadcrumb</value>
+      <include>/site/components/widgets/nexus-product-breadcrumb.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-product-details.xml</key>
+      <value>nexus-product-details</value>
+      <include>/site/components/widgets/nexus-product-details.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </contentZone_o>
+</page>

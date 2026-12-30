@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<page>
+  <content-type>/page/nexus</content-type>
+  <display-template>/templates/web/nexus.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>bf00</objectGroupId>
+  <objectId>bf00140c-ed57-11a8-cc78-66fcd9ed8f1b</objectId>
+  <file-name>index.xml</file-name>
+  <folder-name>checkout</folder-name>
+  <internal-name>Checkout</internal-name>
+  <navLabel>Checkout</navLabel>
+  <placeInNav>false</placeInNav>
+  <orderDefault_f>-1</orderDefault_f>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <urlPattern_s>/checkout</urlPattern_s>
+  <headerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-header.xml</key>
+      <value>nexus-header</value>
+      <include>/site/components/widgets/nexus-header.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </headerWidget_o>
+  <footerWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-footer.xml</key>
+      <value>nexus-footer</value>
+      <include>/site/components/widgets/nexus-footer.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </footerWidget_o>
+  <contentZone_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-checkout-breadcrumb.xml</key>
+      <value>nexus-checkout-breadcrumb</value>
+      <include>/site/components/widgets/nexus-checkout-breadcrumb.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-checkout-heading.xml</key>
+      <value>nexus-checkout-heading</value>
+      <include>/site/components/widgets/nexus-checkout-heading.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-checkout.xml</key>
+      <value>nexus-checkout</value>
+      <include>/site/components/widgets/nexus-checkout.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+    <item>
+      <key>/site/components/widgets/nexus-checkout-summary.xml</key>
+      <value>nexus-checkout-summary</value>
+      <include>/site/components/widgets/nexus-checkout-summary.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </contentZone_o>
+</page>

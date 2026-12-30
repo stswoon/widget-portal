@@ -1,0 +1,319 @@
+{
+  "name": "index.xml",
+  "url": "/site/website/index.xml",
+  "descriptorUrl": "/site/website/index.xml",
+  "descriptorDom": {
+    "page": {
+      "content-type": "/page/nexus",
+      "display-template": "/templates/web/nexus.ftl",
+      "no-template-required": "true",
+      "merge-strategy": "inherit-levels",
+      "objectGroupId": "nxs0",
+      "objectId": "nxs00000-0000-4000-8000-000000000001",
+      "file-name": "index.xml",
+      "folder-name": null,
+      "internal-name": "Home",
+      "createdDate": "2026-12-30T12:00:00.000Z",
+      "createdDate_dt": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+      "navLabel": "Home",
+      "placeInNav": "true",
+      "orderDefault_f": "1000",
+      "disabled": "false",
+      "urlPattern_s": "/",
+      "headerWidget_o": {
+        "item": {
+          "key": "/site/components/widgets/nexus-header.xml",
+          "value": "nexus-header",
+          "include": "/site/components/widgets/nexus-header.xml",
+          "disableFlattening": "false",
+          "component": {
+            "content-type": "/component/header-widget",
+            "display-template": "/templates/web/components/header-widget.ftl",
+            "no-template-required": "true",
+            "merge-strategy": "inherit-levels",
+            "objectGroupId": "hdr0",
+            "objectId": "hdr00000-0000-4000-8000-000000000001",
+            "file-name": "nexus-header.xml",
+            "folder-name": null,
+            "internal-name": "nexus-header",
+            "createdDate": "2026-12-30T12:00:00.000Z",
+            "createdDate_dt": "2026-12-30T12:00:00.000Z",
+            "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+            "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+            "disabled": "false",
+            "name_s": "nexus-header",
+            "colSpan_i": "12",
+            "brandMark_s": "N",
+            "brandTitle_s": "NEXUS",
+            "brandTagline_s": "digital store",
+            "brandHref_s": "/portal",
+            "menuWidget_o": {
+              "item": {
+                "key": "/site/components/widgets/nexus-menu.xml",
+                "value": "nexus-menu",
+                "include": "/site/components/widgets/nexus-menu.xml",
+                "disableFlattening": "false",
+                "component": {
+                  "content-type": "/component/menu-widget",
+                  "display-template": "/templates/web/components/menu-widget.ftl",
+                  "no-template-required": "true",
+                  "merge-strategy": "inherit-levels",
+                  "objectGroupId": "mnu0",
+                  "objectId": "mnu00000-0000-4000-8000-000000000001",
+                  "file-name": "nexus-menu.xml",
+                  "folder-name": null,
+                  "internal-name": "nexus-menu",
+                  "createdDate": "2026-12-30T12:00:00.000Z",
+                  "createdDate_dt": "2026-12-30T12:00:00.000Z",
+                  "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+                  "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+                  "disabled": "false",
+                  "name_s": "nexus-menu",
+                  "colSpan_i": "12",
+                  "menu_o": {
+                    "item": [
+                      { "title_s": "Главная", "url_s": "/portal" },
+                      { "title_s": "Каталог", "url_s": "/portal/catalog" },
+                      { "title_s": "Поддержка", "url_s": "/portal/support" }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "footerWidget_o": {
+        "item": {
+          "key": "/site/components/widgets/nexus-footer.xml",
+          "value": "nexus-footer",
+          "include": "/site/components/widgets/nexus-footer.xml",
+          "disableFlattening": "false",
+          "component": {
+            "content-type": "/component/footer-widget",
+            "display-template": "/templates/web/components/footer-widget.ftl",
+            "no-template-required": "true",
+            "merge-strategy": "inherit-levels",
+            "objectGroupId": "ftr0",
+            "objectId": "ftr00000-0000-4000-8000-000000000001",
+            "file-name": "nexus-footer.xml",
+            "folder-name": null,
+            "internal-name": "nexus-footer",
+            "createdDate": "2026-12-30T12:00:00.000Z",
+            "createdDate_dt": "2026-12-30T12:00:00.000Z",
+            "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+            "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+            "disabled": "false",
+            "name_s": "nexus-footer",
+            "colSpan_i": "12",
+            "blurb_t": "Ключи игр с мгновенной выдачей. Лицензия остаётся в вашем лаунчере.",
+            "columns_o": {
+              "item": [
+                {
+                  "title_s": "Магазин",
+                  "links_o": {
+                    "item": [
+                      { "label_s": "Каталог ключей", "href_s": "/portal/catalog" },
+                      { "label_s": "Главная", "href_s": "/portal" }
+                    ]
+                  }
+                },
+                {
+                  "title_s": "Помощь",
+                  "links_o": {
+                    "item": [
+                      { "label_s": "FAQ и активация", "href_s": "/portal/support" },
+                      { "label_s": "shop@nexus.local", "href_s": "mailto:shop@nexus.local" }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "contentZone_o": {
+        "item": [
+          {
+            "key": "/site/components/widgets/nexus-home-banner.xml",
+            "value": "nexus-home-banner",
+            "include": "/site/components/widgets/nexus-home-banner.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/banner-widget",
+              "display-template": "/templates/web/components/banner-widget.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "bnr0",
+              "objectId": "bnr00000-0000-4000-8000-000000000001",
+              "file-name": "nexus-home-banner.xml",
+              "internal-name": "nexus-home-banner",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-home-banner",
+              "colSpan_i": "12",
+              "image_s": "/img/banner.jpg",
+              "kicker_s": "Магазин ключей",
+              "title_s": "Игра остаётся у тебя",
+              "text_t": "Цифровые ключи для Steam, Epic, Ubisoft и Rockstar.",
+              "ctaLabel_s": "Открыть каталог",
+              "ctaHref_s": "/portal/catalog",
+              "searchEnabled_b": "true"
+            }
+          },
+          {
+            "key": "/site/components/widgets/nexus-home-featured.xml",
+            "value": "nexus-home-featured",
+            "include": "/site/components/widgets/nexus-home-featured.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/product-list",
+              "display-template": "/templates/web/components/product-list.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "pl00",
+              "objectId": "pl000000-0000-4000-8000-000000000001",
+              "file-name": "nexus-home-featured.xml",
+              "internal-name": "nexus-home-featured",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-home-featured",
+              "colSpan_i": "12",
+              "title_s": "Сейчас в фокусе",
+              "source_s": "featured",
+              "limit_i": "4",
+              "cardColSpan_i": "3",
+              "showSearch_b": "false",
+              "showFilters_b": false,
+              "showSort_b": "false"
+            }
+          },
+          {
+            "key": "/site/components/widgets/nexus-home-step-edition.xml",
+            "value": "nexus-home-step-edition",
+            "include": "/site/components/widgets/nexus-home-step-edition.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/steps-widget",
+              "display-template": "/templates/web/components/steps-widget.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "st01",
+              "objectId": "st010000-0000-4000-8000-000000000001",
+              "file-name": "nexus-home-step-edition.xml",
+              "internal-name": "nexus-home-step-edition",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-home-step-edition",
+              "colSpan_i": "4",
+              "title_s": "Выбери издание",
+              "text_t": "Сравни цены и регион активации до оплаты. Доставки нет — только код.",
+              "emoji_s": "🪙"
+            }
+          },
+          {
+            "key": "/site/components/widgets/nexus-home-step-launcher.xml",
+            "value": "nexus-home-step-launcher",
+            "include": "/site/components/widgets/nexus-home-step-launcher.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/steps-widget",
+              "display-template": "/templates/web/components/steps-widget.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "st02",
+              "objectId": "st020000-0000-4000-8000-000000000001",
+              "file-name": "nexus-home-step-launcher.xml",
+              "internal-name": "nexus-home-step-launcher",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-home-step-launcher",
+              "colSpan_i": "4",
+              "title_s": "Свой лаунчер",
+              "text_t": "Steam, Epic, Ubisoft Connect или Rockstar. Ключ привязывается к тебе.",
+              "emoji_s": "🎮"
+            }
+          },
+          {
+            "key": "/site/components/widgets/nexus-home-step-activate.xml",
+            "value": "nexus-home-step-activate",
+            "include": "/site/components/widgets/nexus-home-step-activate.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/steps-widget",
+              "display-template": "/templates/web/components/steps-widget.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "st03",
+              "objectId": "st030000-0000-4000-8000-000000000001",
+              "file-name": "nexus-home-step-activate.xml",
+              "internal-name": "nexus-home-step-activate",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-home-step-activate",
+              "colSpan_i": "4",
+              "title_s": "Активируй сразу",
+              "text_t": "После оплаты копируешь ключ и вставляешь в лаунчер. Готово.",
+              "emoji_s": "⚡"
+            }
+          },
+          {
+            "key": "/site/components/widgets/nexus-support-faq.xml",
+            "value": "nexus-support-faq",
+            "include": "/site/components/widgets/nexus-support-faq.xml",
+            "disableFlattening": "false",
+            "component": {
+              "content-type": "/component/faq-widget",
+              "display-template": "/templates/web/components/faq-widget.ftl",
+              "no-template-required": "true",
+              "merge-strategy": "inherit-levels",
+              "objectGroupId": "faq0",
+              "objectId": "faq00000-0000-4000-8000-000000000001",
+              "file-name": "nexus-support-faq.xml",
+              "internal-name": "nexus-support-faq",
+              "createdDate": "2026-12-30T12:00:00.000Z",
+              "createdDate_dt": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+              "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+              "disabled": "false",
+              "name_s": "nexus-support-faq",
+              "colSpan_i": "12",
+              "multiOpen_b": "true",
+              "items_o": {
+                "item": [
+                  {
+                    "question_s": "Что такое цифровой ключ?",
+                    "answer_t": "Это код активации для лаунчера."
+                  },
+                  {
+                    "question_s": "Как выбрать регион активации?",
+                    "answer_t": "Смотрите чип региона на карточке товара."
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "properties": null,
+  "folder": false
+}

@@ -7,6 +7,10 @@
 !/data-service/package.json
 !/data-service/package-lock.json
 
+!/cms-adapter
+!/cms-adapter/**
+/cms-adapter/node_modules
+
 !/cms/.strapi
 !/cms/.tmp
 !/cms/config

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/product-list</content-type>
+  <display-template>/templates/web/components/product-list.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>39d0</objectGroupId>
+  <objectId>39d05ac2-bdd7-75fa-0c56-d079e8ecd94e</objectId>
+  <file-name>nexus-home-featured.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-home-featured</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-home-featured</name_s>
+  <colSpan_i>12</colSpan_i>
+  <title_s>Сейчас в фокусе</title_s>
+  <source_s>featured</source_s>
+  <limit_i>4</limit_i>
+  <cardColSpan_i>3</cardColSpan_i>
+  <showSearch_b>false</showSearch_b>
+  <showFilters_b>false</showFilters_b>
+  <showSort_b>false</showSort_b>
+</component>

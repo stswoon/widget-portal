@@ -1,0 +1,30 @@
+{
+  "name": "nexus-checkout.xml",
+  "url": "/site/components/widgets/nexus-checkout.xml",
+  "descriptorUrl": "/site/components/widgets/nexus-checkout.xml",
+  "descriptorDom": {
+    "component": {
+      "content-type": "/component/checkout-widget",
+      "display-template": "/templates/web/components/checkout-widget.ftl",
+      "no-template-required": "true",
+      "merge-strategy": "inherit-levels",
+      "objectGroupId": "chk0",
+      "objectId": "chk00000-0000-4000-8000-000000000001",
+      "file-name": "nexus-checkout.xml",
+      "folder-name": null,
+      "internal-name": "nexus-checkout",
+      "createdDate": "2026-12-30T12:00:00.000Z",
+      "createdDate_dt": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate": "2026-12-30T12:00:00.000Z",
+      "lastModifiedDate_dt": "2026-12-30T12:00:00.000Z",
+      "disabled": "false",
+      "name_s": "nexus-checkout",
+      "colSpan_i": "8",
+      "emailPrefill_s": "demo@nexus.local",
+      "payMethods_o": {
+        "item": [{ "value_s": "card" }, { "value_s": "sbp" }]
+      }
+    }
+  },
+  "folder": false
+}

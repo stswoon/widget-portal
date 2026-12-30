@@ -1,0 +1,43 @@
+{
+  "name": "website",
+  "url": "/site/website",
+  "folder": true,
+  "children": [
+    {
+      "name": "index.xml",
+      "url": "/site/website/index.xml",
+      "descriptorUrl": "/site/website/index.xml",
+      "folder": false
+    },
+    {
+      "name": "catalog",
+      "url": "/site/website/catalog",
+      "folder": true,
+      "children": [
+        {
+          "name": "index.xml",
+          "url": "/site/website/catalog/index.xml",
+          "descriptorUrl": "/site/website/catalog/index.xml",
+          "folder": false
+        }
+      ]
+    },
+    {
+      "name": "product",
+      "url": "/site/website/product",
+      "folder": true,
+      "children": [
+        {
+          "name": "index.xml",
+          "url": "/site/website/product/index.xml",
+          "folder": false
+        }
+      ]
+    },
+    {
+      "name": "crafter-level-descriptor.level.xml",
+      "url": "/site/website/crafter-level-descriptor.level.xml",
+      "folder": false
+    }
+  ]
+}

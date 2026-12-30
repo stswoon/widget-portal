@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/html-widget</content-type>
+  <display-template>/templates/web/components/html-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>1d92</objectGroupId>
+  <objectId>1d928fe7-fc4a-f7e6-a2c5-268b1909fb3e</objectId>
+  <file-name>nexus-checkout-heading.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-checkout-heading</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-checkout-heading</name_s>
+  <colSpan_i>12</colSpan_i>
+  <content_t><![CDATA[# Оформление заказа]]></content_t>
+</component>

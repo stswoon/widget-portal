@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/header-widget</content-type>
+  <display-template>/templates/web/components/header-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>ea92</objectGroupId>
+  <objectId>ea920148-b45d-94b8-62d3-90157904a461</objectId>
+  <file-name>nexus-header.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-header</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-header</name_s>
+  <colSpan_i>12</colSpan_i>
+  <menuWidget_o item-list="true">
+    <item>
+      <key>/site/components/widgets/nexus-menu.xml</key>
+      <value>nexus-menu</value>
+      <include>/site/components/widgets/nexus-menu.xml</include>
+      <disableFlattening>false</disableFlattening>
+    </item>
+  </menuWidget_o>
+  <brandMark_s>N</brandMark_s>
+  <brandTitle_s>NEXUS</brandTitle_s>
+  <brandTagline_s>digital store</brandTagline_s>
+  <brandHref_s>/portal</brandHref_s>
+</component>

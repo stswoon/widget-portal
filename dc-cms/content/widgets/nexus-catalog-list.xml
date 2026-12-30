@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/product-list</content-type>
+  <display-template>/templates/web/components/product-list.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>213d</objectGroupId>
+  <objectId>213d2d83-4be1-7eb0-5959-50574a90b0ba</objectId>
+  <file-name>nexus-catalog-list.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-catalog-list</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-catalog-list</name_s>
+  <colSpan_i>12</colSpan_i>
+  <title_s>Игры</title_s>
+  <source_s>catalog</source_s>
+  <pageSize_i>9</pageSize_i>
+  <cardColSpan_i>4</cardColSpan_i>
+  <showSearch_b>true</showSearch_b>
+  <showFilters_b>true</showFilters_b>
+  <showSort_b>true</showSort_b>
+</component>

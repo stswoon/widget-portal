@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/steps-widget</content-type>
+  <display-template>/templates/web/components/steps-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>6d6a</objectGroupId>
+  <objectId>6d6a4988-7431-f598-bc72-f88bd6b7ad42</objectId>
+  <file-name>nexus-home-step-edition.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-home-step-edition</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-home-step-edition</name_s>
+  <colSpan_i>4</colSpan_i>
+  <title_s>Выбери издание</title_s>
+  <text_t><![CDATA[Сравни цены и регион активации до оплаты. Доставки нет — только код.]]></text_t>
+  <emoji_s>🪙</emoji_s>
+</component>

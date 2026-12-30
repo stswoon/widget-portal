@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/product-widget</content-type>
+  <display-template>/templates/web/components/product-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>7780</objectGroupId>
+  <objectId>7780b670-d5a2-47e9-5658-46b55a842148</objectId>
+  <file-name>nexus-product-details.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-product-details</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-product-details</name_s>
+  <colSpan_i>12</colSpan_i>
+  <productName_s>:id</productName_s>
+</component>

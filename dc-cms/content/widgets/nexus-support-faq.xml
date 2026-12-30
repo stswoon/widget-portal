@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/faq-widget</content-type>
+  <display-template>/templates/web/components/faq-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>555f</objectGroupId>
+  <objectId>555faff1-b530-b240-60c4-e65bd5f4b336</objectId>
+  <file-name>nexus-support-faq.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-support-faq</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-support-faq</name_s>
+  <colSpan_i>12</colSpan_i>
+  <items_o item-list="true">
+    <item>
+      <question_s>Что такое цифровой ключ?</question_s>
+      <answer_t><![CDATA[Это код активации для лаунчера. После оплаты копируете его и активируете в Steam, Epic, Ubisoft или Rockstar — игра появляется в вашей библиотеке.]]></answer_t>
+    </item>
+    <item>
+      <question_s>Как выбрать регион активации?</question_s>
+      <answer_t><![CDATA[Смотрите чип региона на карточке товара. RU+CIS обычно для аккаунтов, созданных в этом регионе.]]></answer_t>
+    </item>
+    <item>
+      <question_s>Можно ли купить ключ в подарок?</question_s>
+      <answer_t><![CDATA[Да. После оплаты копируете ключ и отправляете человеку сами — регистрация не нужна.]]></answer_t>
+    </item>
+    <item>
+      <question_s>Как активировать ключ в Steam?</question_s>
+      <answer_t><![CDATA[Клиент Steam → «Игры» → «Активировать через Steam…» → вставьте ключ. Регион должен совпадать с регионом аккаунта.]]></answer_t>
+    </item>
+    <item>
+      <question_s>Что делать, если ключ не подошёл?</question_s>
+      <answer_t><![CDATA[Напишите на shop@nexus.local с номером заказа и скрином ошибки лаунчера. В мокапе это заглушка.]]></answer_t>
+    </item>
+  </items_o>
+  <multiOpen_b>true</multiOpen_b>
+</component>

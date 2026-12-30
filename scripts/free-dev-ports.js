@@ -7,7 +7,7 @@
  */
 const { execSync } = require('child_process');
 
-const PORTS = [3400, 3401, 3402];
+const PORTS = [3400, 3401, 3402, 3403];
 
 function unique(values) {
   return [...new Set(values)];

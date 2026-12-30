@@ -1,5 +1,4 @@
 import { FC, memo, ReactNode } from "react";
-import { CMS_TOKEN } from "@/constants/secrets";
 import { ROUTES } from "@/constants/routes.const";
 import { CmsPageResponse } from "@/app-router-page-engine/PageEngine.model";
 import { matchPage } from "@/app-router-page-engine/pageRender.util";
@@ -18,16 +17,12 @@ interface PageEngineProps {
 export const AppRouterPageEngine: FC<PageEngineProps> = memo(async (props) => {
   console.log(`AppRouterPageEngine::path=${props.path}`);
 
-  const cmsToken = CMS_TOKEN;
-  console.log(`AppRouterPageEngine::cmsToken=${cmsToken}`);
-
   const cmsPageResponse: CmsPageResponse = await fetch(ROUTES.cmsPages, {
-    method: "GET",
-    headers: { Authorization: `Bearer ${cmsToken}` }
+    method: "GET"
   }).then((res) => res.json());
 
-  //here should be CmsAdapter pattern to converter Strapi CMS model or other CMS model
-  //into standard PageEngine model but it is skipped because it is only PoC.
+  // Conversion of Strapi or DC Engine CMS models into the PageEngine model
+  // lives in cms-adapter (CMS_PROVIDER), not in Next.
 
   const [matchedPage, urlParams] = matchPage(props.path, cmsPageResponse.data);
   if (!matchedPage) {

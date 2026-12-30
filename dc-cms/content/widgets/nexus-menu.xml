@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/menu-widget</content-type>
+  <display-template>/templates/web/components/menu-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>dce2</objectGroupId>
+  <objectId>dce24155-f30d-ac8e-05ca-337c00ba9454</objectId>
+  <file-name>nexus-menu.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-menu</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-menu</name_s>
+  <colSpan_i>12</colSpan_i>
+  <menu_o item-list="true">
+    <item>
+      <title_s>Главная</title_s>
+      <url_s>/portal</url_s>
+    </item>
+    <item>
+      <title_s>Каталог</title_s>
+      <url_s>/portal/catalog</url_s>
+    </item>
+    <item>
+      <title_s>Поддержка</title_s>
+      <url_s>/portal/support</url_s>
+    </item>
+  </menu_o>
+</component>

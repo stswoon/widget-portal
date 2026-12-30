@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <content-type>/component/checkout-widget</content-type>
+  <display-template>/templates/web/components/checkout-widget.ftl</display-template>
+  <no-template-required>true</no-template-required>
+  <merge-strategy>inherit-levels</merge-strategy>
+  <objectGroupId>76ab</objectGroupId>
+  <objectId>76abe236-44eb-9a24-e5dd-083819726be0</objectId>
+  <file-name>nexus-checkout.xml</file-name>
+  <folder-name/>
+  <internal-name>nexus-checkout</internal-name>
+  <createdDate>2026-12-30T12:00:00.000Z</createdDate>
+  <createdDate_dt>2026-12-30T12:00:00.000Z</createdDate_dt>
+  <lastModifiedDate>2026-12-30T12:00:00.000Z</lastModifiedDate>
+  <lastModifiedDate_dt>2026-12-30T12:00:00.000Z</lastModifiedDate_dt>
+  <disabled>false</disabled>
+  <name_s>nexus-checkout</name_s>
+  <colSpan_i>8</colSpan_i>
+  <emailPrefill_s>demo@nexus.local</emailPrefill_s>
+  <payMethods_o item-list="true">
+    <item>
+      <value_s>card</value_s>
+    </item>
+    <item>
+      <value_s>sbp</value_s>
+    </item>
+  </payMethods_o>
+</component>
