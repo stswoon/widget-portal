@@ -1,4 +1,6 @@
-// import type { Core } from '@strapi/strapi';
+import type { Core } from '@strapi/strapi';
+import { configurePageLayout } from './bootstrap/configure-page-layout';
+import { seedNexus } from './bootstrap/seed-nexus';
 
 export default {
   /**
@@ -13,8 +15,22 @@ export default {
    * An asynchronous bootstrap function that runs before
    * your application gets started.
    *
-   * This gives you an opportunity to set up your data model,
-   * run jobs, or perform some special logic.
+   * Upserts NEXUS pages and widget instances by urlPattern / name.
+   * Safe to run on every `cms:serve` — will not duplicate pages.
    */
-  bootstrap(/* { strapi }: { strapi: Core.Strapi } */) {},
+  async bootstrap({ strapi }: { strapi: Core.Strapi }) {
+    try {
+      await seedNexus(strapi);
+    } catch (error) {
+      strapi.log.error('[nexus-seed] failed');
+      strapi.log.error(error);
+    }
+
+    try {
+      await configurePageLayout(strapi);
+    } catch (error) {
+      strapi.log.error('[page-layout] failed');
+      strapi.log.error(error);
+    }
+  },
 };

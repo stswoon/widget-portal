@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_widgets_footer_widgets",
+  "info": {
+    "displayName": "FooterWidget"
+  },
+  "options": {},
+  "attributes": {
+    "blurb": {
+      "type": "text"
+    },
+    "columns": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

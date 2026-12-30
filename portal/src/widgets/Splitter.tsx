@@ -1,5 +1,4 @@
 import { FC, memo } from "react";
-import { Box } from "@mui/material";
 
 const DEFAULT_SPLIT = "32px";
 
@@ -8,8 +7,8 @@ export interface SplitterProps {
 }
 
 export const Splitter: FC<SplitterProps> = memo(({ value }) => {
-  value = (value ?? DEFAULT_SPLIT).replace("px", "");
-  return <Box className="taSplitter" height={value + "px"} />;
+  const height = (value ?? DEFAULT_SPLIT).replace("px", "");
+  return <div className="taSplitter" style={{ height: `${height}px` }} />;
 });
 
 Splitter.displayName = "Splitter";

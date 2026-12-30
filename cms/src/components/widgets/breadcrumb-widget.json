@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_widgets_breadcrumb_widgets",
+  "info": {
+    "displayName": "BreadcrumbWidget"
+  },
+  "options": {},
+  "attributes": {
+    "items": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

@@ -5,11 +5,12 @@
   "scripts": {
     "install:all": "npm run install:data-service && npm run install:cms && npm run install:portal",
     "build:all": "npm run build:data-service && npm run build:cms && npm run build:portal",
-    "start:all": "concurrently --kill-others \"npm --prefix ./cms run cms:start\" \"npm --prefix ./data-service run data-service:start\" \"npm --prefix ./portal run portal:start\"",
+    "serve:all": "node ./scripts/free-dev-ports.js && concurrently --kill-others \"npm --prefix ./cms run cms:serve\" \"npm --prefix ./data-service run data-service:start\" \"npm --prefix ./portal run portal:serve\"",
+    "start:all": "node ./scripts/free-dev-ports.js && concurrently --kill-others \"npm --prefix ./cms run cms:start\" \"npm --prefix ./data-service run data-service:start\" \"npm --prefix ./portal run portal:start\"",
     "-----": "echo 0",
-    "install:cms": "echo 'install deps for cms' && npm --prefix ./cms ci",
-    "install:data-service": "echo 'install deps for data-service' && npm --prefix ./data-service ci",
-    "install:portal": "echo 'install deps for portal' && npm --prefix ./portal ci",
+    "install:cms": "echo 'install deps for cms' && node ./cms/scripts/assert-unlocked.js && npm --prefix ./cms install",
+    "install:data-service": "echo 'install deps for data-service' && npm --prefix ./data-service install",
+    "install:portal": "echo 'install deps for portal' && npm --prefix ./portal install",
     "build:cms": "echo 'build cms' && npm --prefix ./cms run cms:build",
     "build:data-service": "echo 'build data-service' && npm --prefix ./data-service run data-service:build",
     "build:portal": "echo 'build portal' && npm --prefix ./portal run portal:build",
@@ -18,5 +19,8 @@
   "dependencies": {
     "concurrently": "^9.2.0",
     "cross-env": "^7.0.3"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x"
   }
 }

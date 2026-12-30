@@ -4,6 +4,29 @@
     "displayName": "BannerWidget"
   },
   "options": {},
-  "attributes": {},
+  "attributes": {
+    "image": {
+      "type": "string"
+    },
+    "kicker": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "ctaHref": {
+      "type": "string"
+    },
+    "searchEnabled": {
+      "type": "boolean",
+      "default": true
+    }
+  },
   "config": {}
 }

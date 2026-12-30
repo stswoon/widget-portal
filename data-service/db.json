@@ -1,100 +1,1480 @@
 {
-  "orders": [
-    {
-      "id": "36a2",
-      "productName": "Samsung Galaxy S24 Ultra",
-      "count": 2
-    },
-    {
-      "id": "40e0",
-      "productName": "Google Pixel Loading",
-      "count": 3
-    },
-    {
-      "id": "1b32",
-      "productName": "Samsung Galaxy S24 Ultra",
-      "count": 2
-    },
-    {
-      "id": "7357",
-      "productName": "Xiaomi 14 Pro",
-      "count": 3
-    },
-    {
-      "id": "9300",
-      "productName": "Apple iPhone 15 Pro",
-      "count": 2
-    },
-    {
-      "id": "4d0b",
-      "productName": "Samsung Galaxy S24 Ultra",
-      "count": 1
-    },
-    {
-      "id": "27df",
-      "productName": "Realme GT 6 Pro",
-      "count": 2
-    }
-  ],
   "products": [
     {
-      "name": "Samsung Galaxy S24 Ultra",
-      "imgSrc": "/img/1.png",
-      "description": "Флагманский смартфон с мощным процессором Exynos 2400, камерой 200 Мп и батареей 5000 мАч.",
-      "fullDescription": "\n# 📱 Samsung Galaxy S24 Ultra — флагман нового поколения\n\n**Samsung Galaxy S24 Ultra** — это воплощение мощности, инноваций и премиального дизайна. Смартфон, способный удовлетворить запросы даже самых требовательных пользователей, предлагая непревзойдённую производительность, выдающуюся камеру и расширенные возможности искусственного интеллекта.\n\n---\n\n## 🔧 Технические характеристики\n\n- **Дисплей:**  \n  6.8-дюймовый Dynamic AMOLED 2X с разрешением QHD+ (3088 x 1440), адаптивная частота обновления от 1 до 120 Гц, HDR10+, защита Gorilla Glass Armor  \n- **Процессор:**  \n  Qualcomm Snapdragon 8 Gen 3 for Galaxy — специально оптимизированная версия чипа для максимальной производительности  \n- **Оперативная память:**  \n  12 ГБ LPDDR5X  \n- **Встроенная память:**  \n  256 ГБ / 512 ГБ / 1 ТБ UFS 4.0  \n- **Операционная система:**  \n  One UI 6.1 на базе Android 14  \n\n---\n\n## 📸 Камера\n\nGalaxy S24 Ultra оснащён одной из самых продвинутых систем мобильной съёмки на рынке:\n\n- **Основная камера:** 200 Мп (f/1.7, OIS)  \n- **Перископ:** 50 Мп с 5-кратным оптическим зумом  \n- **Телеобъектив:** 10 Мп с 3-кратным оптическим зумом  \n- **Ультраширик:** 12 Мп (f/2.2, 120°)  \n- **Фронтальная камера:** 12 Мп с поддержкой 4K и автофокусом  \n\n📷 Поддержка съёмки в RAW, ночной режим, портреты с эффектом боке, съёмка видео в 8K при 30 кадрах в секунду и интеллектуальная постобработка на базе Galaxy AI.\n\n---\n\n## 🤖 Galaxy AI — искусственный интеллект нового уровня\n\nСерия S24 активно интегрирует Galaxy AI:\n\n- 📞 Live Translate — мгновенный перевод звонков в реальном времени  \n- ✍️ Note Assist — автоматическое структурирование и суммирование заметок  \n- 🌐 Browsing Assist — резюме веб-страниц  \n- 🖼️ Generative Edit — интеллектуальное редактирование фотографий (удаление объектов, замена фона и т.д.)\n\n---\n\n## 🔋 Аккумулятор и зарядка\n\n- **Ёмкость:** 5000 мАч  \n- **Быстрая зарядка:** 45 Вт (50% за ~20 минут)  \n- **Беспроводная зарядка:** 15 Вт  \n- **Обратная зарядка:** Wireless PowerShare  \n\n---\n\n## ✏️ S Pen\n\nGalaxy S24 Ultra остаётся единственным в серии S с поддержкой **встроенного стилуса S Pen**. Это инструмент для заметок, рисования, навигации, выделения текста и управления презентациями.\n\n---\n\n## 🌐 Подключение\n\n- 5G, Wi-Fi 7, Bluetooth 5.3, NFC, UWB  \n- Поддержка eSIM и Dual SIM  \n- Защита от воды и пыли по стандарту IP68  \n\n---\n\n## 📦 Комплектация\n\n- Смартфон Galaxy S24 Ultra  \n- Стилус S Pen  \n- Кабель USB-C  \n- Документация  \n\n(Блок питания продаётся отдельно)\n\n---\n\n## 💬 Заключение\n\nSamsung Galaxy S24 Ultra — это мощный, умный и универсальный смартфон, созданный для тех, кто хочет максимум: будь то работа, творчество, мобильная фотография или развлечения. Его не зря называют самым «прокачанным» Android-смартфоном 2024 года.\n",
-      "id": "cf1d"
+      "id": "cyberpunk-2077",
+      "name": "Cyberpunk 2077",
+      "genre": "action",
+      "img": "/img/cover-cyberpunk.jpg",
+      "price": 1899,
+      "description": "Найт-Сити не прощает слабых. Открытый мир и сюжет, который держит после патчей.",
+      "badge": "Хит",
+      "type": "key",
+      "launchers": [
+        "Steam",
+        "Epic"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "киберпанк",
+        "киберпанк 2077",
+        "cp77",
+        "найт-сити",
+        "найт сити"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Apple iPhone 15 Pro",
-      "imgSrc": "/img/2.png",
-      "description": "Премиум-смартфон от Apple с чипом A17 Pro, титановой рамкой и улучшенной камерой для портретов.",
-      "id": "7276"
+      "id": "elden-ring",
+      "name": "ELDEN RING",
+      "genre": "rpg",
+      "img": "/img/cover-elden.jpg",
+      "price": 2499,
+      "description": "Открытое Междуземье и боссы, которые учат смирению. Ключ навсегда в Steam.",
+      "badge": "Игра года",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "элден",
+        "эльден",
+        "элден ринг",
+        "elden"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Google Pixel Loading",
-      "imgSrc": "/img/3.png",
-      "description": "Чистый Android и мощная камера с поддержкой ИИ — идеальный выбор для любителей фото и простоты.",
-      "id": "2a98"
+      "id": "forza-horizon-5",
+      "name": "Forza Horizon 5",
+      "genre": "racing",
+      "img": "/img/cover-forza.jpg",
+      "price": 1299,
+      "description": "Мексика, фестивали и сотни машин. Arcade-гонка на закат.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "форза",
+        "форза хорайзон",
+        "forza",
+        "хорайзон"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Xiaomi 14 Pro",
-      "imgSrc": "/img/4.png",
-      "description": "Флагман Xiaomi с AMOLED экраном 2K, процессором Snapdragon 8 Gen 3 и быстрой зарядкой 120 Вт.",
-      "id": "b0b4"
+      "id": "hogwarts-legacy",
+      "name": "Hogwarts Legacy",
+      "genre": "fantasy",
+      "img": "/img/cover-hogwarts.jpg",
+      "price": 1599,
+      "description": "Свой путь в замке: факультеты, заклинания и открытый мир вокруг.",
+      "badge": "Легенда",
+      "type": "key",
+      "launchers": [
+        "Steam",
+        "Epic"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "хогвартс",
+        "хогвартс легаси",
+        "гарри поттер",
+        "hogwarts"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "OnePlus 12",
-      "imgSrc": "/img/5.png",
-      "description": "Сбалансированный смартфон с 6.8'' дисплеем, до 16 ГБ ОЗУ и суперплавной работой системы.",
-      "id": "395d"
+      "id": "mortal-shell-2",
+      "name": "Mortal Shell II",
+      "genre": "action",
+      "img": "/img/cover-mortal.jpg",
+      "price": 2199,
+      "description": "Soulslike с оболочками и тяжёлым темпом боя.",
+      "badge": "Премьера",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "мортал шелл",
+        "мортал",
+        "soulslike"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Sony Xperia 1 VI",
-      "imgSrc": "/img/6.png",
-      "description": "Флагман для фанатов мультимедиа: дисплей 4K OLED, кинематографическая камера и звук высокого качества.",
-      "id": "b1c8"
+      "id": "rdr2",
+      "name": "Red Dead Redemption 2",
+      "genre": "adventure",
+      "img": "/img/cover-rdr2.jpg",
+      "price": 1199,
+      "description": "Эпический вестерн: лагерь, охота и сюжет, который не отпускает.",
+      "type": "key",
+      "launchers": [
+        "Rockstar",
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "ред дед",
+        "реддед",
+        "rdr",
+        "rdr2",
+        "вестерн",
+        "ред эмпшн"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Realme GT 6 Pro",
-      "imgSrc": "/img/7.png",
-      "description": "Игровой монстр с чипом Snapdragon и экраном с частотой 144 Гц для максимального погружения.",
-      "id": "f761"
+      "id": "witcher-3",
+      "name": "The Witcher 3",
+      "genre": "rpg",
+      "img": "/img/cover-witcher.jpg",
+      "price": 899,
+      "description": "Континент, контракты и выборы, от которых не отвертеться.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "ведьмак",
+        "ведьмак 3",
+        "витчер",
+        "witcher"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Motorola Edge 50 Ultra",
-      "imgSrc": "/img/8.png",
-      "description": "Элегантный дизайн, мощное железо и быстрая зарядка — отличный выбор для современного пользователя.",
-      "id": "641e"
+      "id": "neon-arena",
+      "name": "Neon Arena",
+      "genre": "shooter",
+      "img": "/img/cover-shooter.jpg",
+      "price": 1499,
+      "description": "Тактический шутер в неоновой арене. Ключ для Steam.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "неон",
+        "арена",
+        "шутер"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Asus Error",
-      "description": "Игровой смартфон с активным охлаждением, ультра быстрым откликом и RGB-подсветкой.",
-      "id": "dbfb"
+      "id": "ward-protocol",
+      "name": "Ward Protocol",
+      "genre": "horror",
+      "img": "/img/cover-horror.jpg",
+      "price": 1099,
+      "description": "Выживание в заброшенном медблоке. Свет — ресурс.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "вард",
+        "хоррор",
+        "медблок"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
     },
     {
-      "name": "Nothing Phone (2)",
-      "description": "Уникальный дизайн с подсветкой Glyph, чистый Android и производительность на уровне флагмана.",
-      "id": "f810"
+      "id": "stardew-valley",
+      "name": "Stardew Valley",
+      "genre": "simulator",
+      "img": "/img/cover-farm.jpg",
+      "price": 499,
+      "description": "Ферма, соседи и спокойный год в долине.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "стардью",
+        "стардью валли",
+        "ферма",
+        "stardew"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "europa-front",
+      "name": "Europa Front",
+      "genre": "strategy",
+      "img": "/img/cover-strategy.jpg",
+      "price": 1399,
+      "description": "Глобальная стратегия: карты, дипломатия, армии.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "европа",
+        "стратегия",
+        "europa"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "night-kickoff",
+      "name": "Night Kickoff",
+      "genre": "sports",
+      "img": "/img/cover-sports.jpg",
+      "price": 3299,
+      "description": "Ночной стадион, карьера и онлайн. Спортивный симулятор.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "футбол",
+        "кикофф",
+        "спорт",
+        "стадион"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "lost-expedition",
+      "name": "Lost Expedition",
+      "genre": "adventure",
+      "img": "/img/cover-adventure.jpg",
+      "price": 1799,
+      "description": "Затерянный город в джунглях и экспедиция без карты.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "экспедиция",
+        "джунгли",
+        "приключения"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "abyss-below",
+      "name": "Abyss Below",
+      "genre": "simulator",
+      "img": "/img/cover-ocean.jpg",
+      "price": 799,
+      "description": "Подводное исследование: кислород, флора и странные глубины.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "бездна",
+        "океан",
+        "дайвинг",
+        "подвод"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "megapolis",
+      "name": "Megapolis",
+      "genre": "strategy",
+      "img": "/img/cover-city.jpg",
+      "price": 1699,
+      "description": "Градостроительный симулятор: районы, трафик, экономика.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "мегаполис",
+        "город",
+        "сити билдер"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "long-haul",
+      "name": "Long Haul",
+      "genre": "simulator",
+      "img": "/img/cover-truck.jpg",
+      "price": 749,
+      "description": "Дальнобой по ночной Европе. Рейсы, погода, сервис.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "дальнобой",
+        "грузовик",
+        "truck",
+        "фура"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "skyline-guardian",
+      "name": "Skyline Guardian",
+      "genre": "action",
+      "img": "/img/cover-hero.jpg",
+      "price": 2599,
+      "description": "Экшен в дождливом мегаполисе. Паркур и рукопашная.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "скайлайн",
+        "супергерой",
+        "паркур"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    },
+    {
+      "id": "crown-of-stars",
+      "name": "Crown of Stars",
+      "genre": "fantasy",
+      "img": "/img/cover-elden.jpg",
+      "price": 2299,
+      "description": "Фэнтези-RPG с открытым миром и тяжёлыми боссами.",
+      "type": "key",
+      "launchers": [
+        "Steam"
+      ],
+      "regions": [
+        "RU+CIS",
+        "Global"
+      ],
+      "editions": [
+        "Standard"
+      ],
+      "aliases": [
+        "корона",
+        "звёзды",
+        "звезды",
+        "фэнтези"
+      ],
+      "meta": {
+        "release": "Цифровой ключ",
+        "age": "16+",
+        "dev": "Studio",
+        "publisher": "Publisher"
+      },
+      "sysMin": [
+        [
+          "ОС",
+          "Windows 10"
+        ],
+        [
+          "Процессор",
+          "Intel Core i5-8400"
+        ],
+        [
+          "ОЗУ",
+          "8 GB"
+        ],
+        [
+          "Видеокарта",
+          "GTX 1060"
+        ],
+        [
+          "Место",
+          "50 GB"
+        ]
+      ],
+      "sysRec": [
+        [
+          "ОС",
+          "Windows 10/11"
+        ],
+        [
+          "Процессор",
+          "Intel Core i7-8700"
+        ],
+        [
+          "ОЗУ",
+          "16 GB"
+        ],
+        [
+          "Видеокарта",
+          "RTX 3060"
+        ],
+        [
+          "Место",
+          "70 GB"
+        ]
+      ]
+    }
+  ],
+  "genres": [
+    {
+      "id": "all",
+      "label": "Все жанры"
+    },
+    {
+      "id": "action",
+      "label": "Экшен"
+    },
+    {
+      "id": "shooter",
+      "label": "Шутер"
+    },
+    {
+      "id": "rpg",
+      "label": "RPG"
+    },
+    {
+      "id": "fantasy",
+      "label": "Фэнтези"
+    },
+    {
+      "id": "horror",
+      "label": "Хоррор"
+    },
+    {
+      "id": "adventure",
+      "label": "Приключения"
+    },
+    {
+      "id": "racing",
+      "label": "Гонки"
+    },
+    {
+      "id": "strategy",
+      "label": "Стратегия"
+    },
+    {
+      "id": "sports",
+      "label": "Спорт"
+    },
+    {
+      "id": "simulator",
+      "label": "Симулятор"
+    }
+  ],
+  "orders": [
+    {
+      "id": "9866",
+      "productId": "night-kickoff",
+      "name": "Night Kickoff",
+      "price": 3299,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-IC6Z-229S-PFJ9"
+    },
+    {
+      "id": "16cb",
+      "productId": "abyss-below",
+      "name": "Abyss Below",
+      "price": 799,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-13WX-7KPS-FO40"
+    },
+    {
+      "id": "5dbc",
+      "productId": "crown-of-stars",
+      "name": "Crown of Stars",
+      "price": 2299,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-02DC-FIWC-OCZG"
+    },
+    {
+      "id": "e23e",
+      "productId": "crown-of-stars",
+      "name": "Crown of Stars",
+      "price": 2299,
+      "launcher": "Steam",
+      "region": "Global",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-MSMN-ADCW-MFNS"
+    },
+    {
+      "id": "385a",
+      "productId": "elden-ring",
+      "name": "ELDEN RING",
+      "price": 2499,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-VKZD-LJD5-VBGC"
+    },
+    {
+      "id": "1825",
+      "productId": "long-haul",
+      "name": "Long Haul",
+      "price": 749,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-M4FB-K830-OYIR"
+    },
+    {
+      "id": "36e7",
+      "productId": "ward-protocol",
+      "name": "Ward Protocol",
+      "price": 1099,
+      "launcher": "Steam",
+      "region": "RU+CIS",
+      "edition": "Standard",
+      "email": "demo@nexus.local",
+      "key": "NEXUS-7KVC-8YPN-R5M7"
     }
   ]
 }

@@ -7,13 +7,21 @@ export interface CmsPage {
    * "/product/:id"
    */
   urlPattern: string;
-  headerWidget: CmsWidgetReference;
+  headerWidget?: CmsWidgetReference;
+  footerWidget?: CmsWidgetReference;
   contentZone: CmsWidgetReference[];
 }
 
 export interface CmsWidgetReference {
+  id?: number;
+  documentId?: string;
   name: string;
-  widget: CmsWidget[];
+  colSpan?: number;
+  /**
+   * Dynamic zone payload. Nested WidgetInstance relations are often returned
+   * without this field (populate-deep skips a collection it already visited).
+   */
+  widget?: CmsWidget[];
 }
 
 export interface CmsWidget {

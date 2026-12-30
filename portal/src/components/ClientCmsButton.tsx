@@ -1,21 +1,22 @@
 "use client";
 
 import { FC, memo } from "react";
-import { Button, Stack } from "@mui/material";
+import { Button } from "@/components/ui/button";
 
 export const ClientCmsButton: FC = memo(() => {
   return (
-    <Stack className="taClientCmsButton" direction="row" gap={2} marginLeft={4}>
+    <div className="taClientCmsButton flex items-center gap-2">
       <Button
-        variant="contained"
+        variant="outline"
+        size="sm"
         onClick={() => (window.location.href = "http://" + window.location.hostname + ":3401")}
       >
         CMS
       </Button>
-      <Button variant="contained" onClick={() => (window.location.href = "/api/revalidate")}>
+      <Button variant="outline" size="sm" onClick={() => (window.location.href = "/api/revalidate")}>
         Revalidate
       </Button>
-    </Stack>
+    </div>
   );
 });
 

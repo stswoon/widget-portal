@@ -4,6 +4,15 @@
     "displayName": "CheckoutWidget"
   },
   "options": {},
-  "attributes": {},
+  "attributes": {
+    "emailPrefill": {
+      "type": "string",
+      "default": "demo@nexus.local"
+    },
+    "payMethods": {
+      "type": "json",
+      "default": ["card", "sbp"]
+    }
+  },
   "config": {}
 }

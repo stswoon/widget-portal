@@ -4,6 +4,35 @@
     "displayName": "ProductList"
   },
   "options": {},
-  "attributes": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "source": {
+      "type": "enumeration",
+      "enum": ["featured", "catalog"]
+    },
+    "limit": {
+      "type": "integer"
+    },
+    "pageSize": {
+      "type": "integer"
+    },
+    "cardColSpan": {
+      "type": "integer",
+      "min": 1,
+      "max": 12,
+      "default": 4
+    },
+    "showSearch": {
+      "type": "boolean"
+    },
+    "showFilters": {
+      "type": "boolean"
+    },
+    "showSort": {
+      "type": "boolean"
+    }
+  },
   "config": {}
 }

@@ -1,5 +1,6 @@
 import { FC, memo } from "react";
-import { Alert } from "@mui/material";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
+import { CircleAlertIcon } from "lucide-react";
 
 interface AlertErrorProps {
   message: string;
@@ -7,10 +8,12 @@ interface AlertErrorProps {
 
 export const AlertError: FC<AlertErrorProps> = memo(({ message }) => {
   return (
-    <Alert className="taError" severity="error">
-      {message}
+    <Alert className="taError" variant="destructive">
+      <CircleAlertIcon />
+      <AlertTitle>Ошибка</AlertTitle>
+      <AlertDescription>{message}</AlertDescription>
     </Alert>
   );
 });
 
-AlertError.displayName = "Error";
+AlertError.displayName = "AlertError";

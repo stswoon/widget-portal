@@ -9,6 +9,22 @@
       "type": "relation",
       "relation": "oneToOne",
       "target": "api::widget-instance.widget-instance"
+    },
+    "brandMark": {
+      "type": "string",
+      "default": "N"
+    },
+    "brandTitle": {
+      "type": "string",
+      "default": "NEXUS"
+    },
+    "brandTagline": {
+      "type": "string",
+      "default": "digital store"
+    },
+    "brandHref": {
+      "type": "string",
+      "default": "/portal"
     }
   },
   "config": {}

@@ -1,32 +1,24 @@
-import { Box, Button, Typography } from "@mui/material";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyTitle } from "@/components/ui/empty";
+import { LINKS } from "@/constants/routes.const";
 
 export default function NotFound() {
   return (
-    <Box
-      display="flex"
-      flexDirection="column"
-      justifyContent="center"
-      alignItems="center"
-      height="100vh"
-      textAlign="center"
-      p={2}
-    >
-      <Typography variant="h1" fontWeight="bold" color="primary">
-        404
-      </Typography>
-      <Typography variant="h4" mb={2}>
-        Page not found
-      </Typography>
-      <Typography variant="body1" mb={4} maxWidth="400px">
-        You might have entered a wrong address or the page has been moved.
-      </Typography>
-      <Button variant="contained" color="primary" href="/">
-        Go to Root
-      </Button>
-    </Box>
+    <div className="flex min-h-screen items-center justify-center p-6">
+      <Empty>
+        <EmptyHeader>
+          <EmptyTitle>404 — страница не найдена</EmptyTitle>
+          <EmptyDescription>
+            Возможно, адрес введён неверно или страница была перемещена.
+          </EmptyDescription>
+        </EmptyHeader>
+        <EmptyContent>
+          <Button render={<Link href={LINKS.portal} />} nativeButton={false}>
+            На главную
+          </Button>
+        </EmptyContent>
+      </Empty>
+    </div>
   );
-};
-
-// export default function NotFound() {
-//   return <div>404 - Page Not Found</div>
-// }
+}

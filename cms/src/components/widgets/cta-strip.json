@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_widgets_cta_strips",
+  "info": {
+    "displayName": "CtaStrip"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "ctaHref": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

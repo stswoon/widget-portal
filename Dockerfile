@@ -10,6 +10,7 @@ WORKDIR /app
 COPY --from=builder /app/package.json ./
 COPY --from=builder /app/node_modules ./node_modules
 COPY --from=builder /app/portal/.next/standalone ./portal
+COPY --from=builder /app/portal/start-portal.cjs ./portal/start-portal.cjs
 COPY --from=builder /app/cms ./cms
 COPY --from=builder /app/data-service ./data-service
 EXPOSE 3400

@@ -7,8 +7,7 @@
   "attributes": {
     "name": {
       "type": "string",
-      "required": true,
-      "unique": false
+      "required": true
     }
   },
   "config": {}
