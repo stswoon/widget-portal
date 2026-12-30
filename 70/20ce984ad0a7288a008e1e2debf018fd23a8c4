@@ -1,0 +1,299 @@
+cms-adapter/test/fixtures/product-widget.json
+  s_d1309a2e8aafd5::t_b15e092a9dbb88 1-27
+dc-cms/templates/web/components/product-list.ftl
+  s_343f7fed1793cb::t_ecc24ab3d91930 1-5
+dc-cms/templates/web/components/cta-strip.ftl
+  s_343f7fed1793cb::t_c9f3bccf1e3619 1-6
+cms-adapter/package.json
+  s_d1309a2e8aafd5::t_4eb1f876d6b816 1-19
+dc-cms/templates/web/components/menu-widget.ftl
+  s_343f7fed1793cb::t_23f9fdefd6521b 1-6
+cms-adapter/test/app.test.js
+  s_d1309a2e8aafd5::t_53627a02e16858 1-109
+cms-adapter/.env.example
+  s_d1309a2e8aafd5::t_bf21258df224b6 1-9
+cms-adapter/.gitignore
+  s_d1309a2e8aafd5::t_4f7e91495c77bf 1-2
+cms-adapter/README.md
+  s_d1309a2e8aafd5::t_959fda3bba406a 1-39
+cms-adapter/src/providers/dc.js
+  s_d1309a2e8aafd5::t_68d8fe99e0a0c5 1-32,37,39-42,46-81
+  s_d1309a2e8aafd5::t_89a268c5e18717 33-36,38,43-45
+dc-cms/templates/web/components/header-widget.ftl
+  s_343f7fed1793cb::t_adb0b60e02c80d 1-7
+dc-cms/templates/web/components/genre-mosaic.ftl
+  s_343f7fed1793cb::t_c9856e61d97148 1-4
+cms-adapter/src/app.js
+  s_d1309a2e8aafd5::t_82811089907056 1-56
+dc-cms/templates/web/components/footer-widget.ftl
+  s_343f7fed1793cb::t_269f1ae775c2c0 1-12
+cms-adapter/src/index.js
+  s_d1309a2e8aafd5::t_cc25c7e0080426 1-15
+scripts/free-dev-ports.js
+  s_cc3448ec08112d::t_183622c583611c 10
+dc-cms/templates/web/components/checkout-summary.ftl
+  s_343f7fed1793cb::t_4a9a1c02b98336 1-4
+README.md
+  s_cc3448ec08112d::t_54e5ddecaee6b9 182
+  s_cc3448ec08112d::t_d282610a758e1a 95-136
+dc-cms/templates/web/components/checkout-widget.ftl
+  s_343f7fed1793cb::t_c5a886875bb10d 1-7
+dc-cms/templates/web/components/breadcrumb-widget.ftl
+  s_343f7fed1793cb::t_6559681497be58 1-6
+cms-adapter/test/dc-mapper.test.js
+  s_d1309a2e8aafd5::t_d2186206a002e1 1-157
+dc-cms/templates/web/nexus.ftl
+  s_343f7fed1793cb::t_4c0ba51491890d 1-29
+dc-cms/templates/web/components/faq-widget.ftl
+  s_343f7fed1793cb::t_7726aa697378aa 1-9
+portal/src/components/ClientCmsButton.tsx
+  s_cc3448ec08112d::t_07ccf32640d6db 7-21,24
+portal/src/app-router-page-engine/AppRouterPageEngine.tsx
+  s_cc3448ec08112d::t_32b3681544dce5 21,24-25
+cms-adapter/src/providers/strapi.js
+  s_d1309a2e8aafd5::t_9737afbfbdf891 1-45
+portal/src/app/api/proxy/[...path]/route.ts
+  s_cc3448ec08112d::t_edb5827528180c 24
+package.json
+  s_cc3448ec08112d::t_022763dfb3277b 6-9,13,17
+.dockerignore
+  s_cc3448ec08112d::t_706b26bf93f3a8 10-11,13
+  s_cc3448ec08112d::t_aea2daf674cbe2 12
+dc-cms/README.md
+  s_1e282856c6aa74::t_9ed04168fae431 1-15
+  s_1e282856c6aa74::t_f133956b499881 16
+  s_343f7fed1793cb::t_8bfe9affa9bc4f 17-18
+cms-adapter/src/config.js
+  s_d1309a2e8aafd5::t_ecb6557ddb77bc 1-22
+Dockerfile
+  s_cc3448ec08112d::t_f83770d6d8ab8c 16,20,27-28
+dc-cms/templates/web/components/product-widget.ftl
+  s_343f7fed1793cb::t_b5aa8269562bef 1-4
+cms-adapter/src/mapper/dc-mapper.js
+  s_d1309a2e8aafd5::t_fc381c2b1a9f9d 1-325,331-364
+  s_d1309a2e8aafd5::t_b7ebf7cf9cafd1 326-330
+dc-cms/templates/web/components/html-widget.ftl
+  s_343f7fed1793cb::t_368129cb1d8938 1-4
+dc-cms/templates/web/components/splitter.ftl
+  s_343f7fed1793cb::t_0e62edfa8c9e55 1-3
+cms-adapter/test/fixtures/checkout-widget.json
+  s_d1309a2e8aafd5::t_8888573b203729 1-30
+dc-cms/templates/web/components/steps-widget.ftl
+  s_343f7fed1793cb::t_f341c7b73dc66c 1-6
+cms-adapter/test/fixtures/website-tree.json
+  s_d1309a2e8aafd5::t_bfbef7f453268f 1-43
+dc-cms/seed.mjs
+  s_1e282856c6aa74::t_73b71f196df05b 1-32,35-62,65-67,69-75,78-79,83-159,163-164,185,190-219,256,258-288,292-414
+  s_1e282856c6aa74::t_fa22d62e0f8d6f 161-162,165
+  s_1e282856c6aa74::t_8679d07ce9b96a 179
+  s_1e282856c6aa74::t_df82427f43aade 160,166-178,180-184,186-189
+  s_1e282856c6aa74::t_fd5f8be1d72fbd 33-34
+  s_1e282856c6aa74::t_ba004d063e6ac4 220-255,257
+  s_1e282856c6aa74::t_32bf71de2363b1 289-291
+  s_1e282856c6aa74::t_aa1f790770065d 76-77,80-82
+  s_1e282856c6aa74::t_0e8c7609bfaf7a 63-64,68
+cms-adapter/test/fixtures/home-page.json
+  s_d1309a2e8aafd5::t_e54c21978669ce 1-319
+dc-cms/templates/web/components/banner-widget.ftl
+  s_343f7fed1793cb::t_70b897a039779c 1-7
+cms-adapter/package-lock.json
+  s_8bdb96b2688c44::t_054bda21e9dd39 1-886
+dc-cms/content-types/component/banner-widget/config.xml
+  s_8bdb96b2688c44::t_78c949cf25a3b8 1-13
+dc-cms/content-types/component/banner-widget/controller.groovy
+  s_8bdb96b2688c44::t_4cec99d1a822a1 1-13
+dc-cms/content-types/component/banner-widget/form-definition.xml
+  s_8bdb96b2688c44::t_30a57e15360f88 1-470
+dc-cms/content-types/component/breadcrumb-widget/config.xml
+  s_8bdb96b2688c44::t_7e0f29634b9c3f 1-13
+dc-cms/content-types/component/breadcrumb-widget/controller.groovy
+  s_8bdb96b2688c44::t_07899ea62b823d 1-13
+dc-cms/content-types/component/breadcrumb-widget/form-definition.xml
+  s_8bdb96b2688c44::t_06fae32ffac30e 1-299
+dc-cms/content-types/component/checkout-summary/config.xml
+  s_8bdb96b2688c44::t_c58f3965ce7257 1-13
+dc-cms/content-types/component/checkout-summary/controller.groovy
+  s_8bdb96b2688c44::t_9dc38c43de9f10 1-13
+dc-cms/content-types/component/checkout-summary/form-definition.xml
+  s_8bdb96b2688c44::t_fa6b7303b37139 1-232
+dc-cms/content-types/component/checkout-widget/config.xml
+  s_8bdb96b2688c44::t_44b9235c239692 1-13
+dc-cms/content-types/component/checkout-widget/controller.groovy
+  s_8bdb96b2688c44::t_64be30e56e443c 1-13
+dc-cms/content-types/component/checkout-widget/form-definition.xml
+  s_8bdb96b2688c44::t_c99dad9441d157 1-299
+dc-cms/content-types/component/cta-strip/config.xml
+  s_8bdb96b2688c44::t_beeeb66041e69d 1-13
+dc-cms/content-types/component/cta-strip/controller.groovy
+  s_8bdb96b2688c44::t_1b73cb98dff768 1-13
+dc-cms/content-types/component/cta-strip/form-definition.xml
+  s_8bdb96b2688c44::t_62efcc282597e2 1-361
+dc-cms/content-types/component/faq-widget/config.xml
+  s_8bdb96b2688c44::t_35c3efcdb14a3b 1-13
+dc-cms/content-types/component/faq-widget/controller.groovy
+  s_8bdb96b2688c44::t_9b23e980beb42c 1-13
+dc-cms/content-types/component/faq-widget/form-definition.xml
+  s_8bdb96b2688c44::t_2ad39566ca179b 1-322
+dc-cms/content-types/component/footer-widget/config.xml
+  s_8bdb96b2688c44::t_d1e90ba332e20a 1-13
+dc-cms/content-types/component/footer-widget/controller.groovy
+  s_8bdb96b2688c44::t_2113e442c2ce4f 1-13
+dc-cms/content-types/component/footer-widget/form-definition.xml
+  s_8bdb96b2688c44::t_ac602549cf62f4 1-409
+dc-cms/content-types/component/genre-mosaic/config.xml
+  s_8bdb96b2688c44::t_1f4c9cb539468c 1-13
+dc-cms/content-types/component/genre-mosaic/controller.groovy
+  s_8bdb96b2688c44::t_13c007dc52df02 1-13
+dc-cms/content-types/component/genre-mosaic/form-definition.xml
+  s_8bdb96b2688c44::t_9174ba2ff6b8b9 1-275
+dc-cms/content-types/component/header-widget/config.xml
+  s_8bdb96b2688c44::t_0b630195e2081b 1-13
+dc-cms/content-types/component/header-widget/controller.groovy
+  s_8bdb96b2688c44::t_403e52ae702585 1-13
+dc-cms/content-types/component/header-widget/form-definition.xml
+  s_8bdb96b2688c44::t_247553a65bb03f 1-442
+dc-cms/content-types/component/html-widget/config.xml
+  s_8bdb96b2688c44::t_b87bf510dc9e5d 1-13
+dc-cms/content-types/component/html-widget/controller.groovy
+  s_8bdb96b2688c44::t_a07dda962c9fc2 1-13
+dc-cms/content-types/component/html-widget/form-definition.xml
+  s_8bdb96b2688c44::t_5f6f6b2724c452 1-232
+dc-cms/content-types/component/menu-widget/config.xml
+  s_8bdb96b2688c44::t_05e37551cf9415 1-13
+dc-cms/content-types/component/menu-widget/controller.groovy
+  s_8bdb96b2688c44::t_d39763ac6e9960 1-13
+dc-cms/content-types/component/menu-widget/form-definition.xml
+  s_8bdb96b2688c44::t_42472d80b2dd30 1-299
+dc-cms/content-types/component/product-list/config.xml
+  s_8bdb96b2688c44::t_fcf55084b10dc0 1-13
+dc-cms/content-types/component/product-list/controller.groovy
+  s_8bdb96b2688c44::t_3a4920eac67d18 1-13
+dc-cms/content-types/component/product-list/form-definition.xml
+  s_8bdb96b2688c44::t_9b80569016e3e8 1-486
+dc-cms/content-types/component/product-widget/config.xml
+  s_8bdb96b2688c44::t_05904ee893b033 1-13
+dc-cms/content-types/component/product-widget/controller.groovy
+  s_8bdb96b2688c44::t_b03cbb7f5efd52 1-13
+dc-cms/content-types/component/product-widget/form-definition.xml
+  s_8bdb96b2688c44::t_a6de760c399818 1-232
+dc-cms/content-types/component/splitter/config.xml
+  s_8bdb96b2688c44::t_efb8f1b2d3a20e 1-13
+dc-cms/content-types/component/splitter/controller.groovy
+  s_8bdb96b2688c44::t_346b6963b30a5a 1-13
+dc-cms/content-types/component/splitter/form-definition.xml
+  s_8bdb96b2688c44::t_607ce824198e01 1-245
+dc-cms/content-types/component/steps-widget/config.xml
+  s_8bdb96b2688c44::t_13e0bc190b7fdb 1-13
+dc-cms/content-types/component/steps-widget/controller.groovy
+  s_8bdb96b2688c44::t_0b98e160ff4db2 1-13
+dc-cms/content-types/component/steps-widget/form-definition.xml
+  s_8bdb96b2688c44::t_89b6e86040e75c 1-318
+dc-cms/content-types/page/nexus/config.xml
+  s_8bdb96b2688c44::t_a8613aec2c56cd 1-13
+dc-cms/content-types/page/nexus/controller.groovy
+  s_8bdb96b2688c44::t_c4e81bdf6e164c 1-13
+dc-cms/content-types/page/nexus/form-definition.xml
+  s_8bdb96b2688c44::t_96114e2f400ea9 1-498
+dc-cms/content/pages/catalog/index.xml
+  s_8bdb96b2688c44::t_19074ddf528cde 1-57
+dc-cms/content/pages/checkout/index.xml
+  s_8bdb96b2688c44::t_2cb37241f8f344 1-63
+dc-cms/content/pages/index.xml
+  s_8bdb96b2688c44::t_dea4419af85863 1-81
+dc-cms/content/pages/product/index.xml
+  s_8bdb96b2688c44::t_7a4b67d182f9fc 1-51
+dc-cms/content/pages/support/index.xml
+  s_8bdb96b2688c44::t_59c885708d89b3 1-57
+dc-cms/content/widgets/nexus-catalog-breadcrumb.xml
+  s_8bdb96b2688c44::t_4fb5c1a11347cc 1-29
+dc-cms/content/widgets/nexus-catalog-heading.xml
+  s_8bdb96b2688c44::t_150d01aefab3e5 1-20
+dc-cms/content/widgets/nexus-catalog-list.xml
+  s_8bdb96b2688c44::t_01f433e5d37ac6 1-26
+dc-cms/content/widgets/nexus-checkout-breadcrumb.xml
+  s_8bdb96b2688c44::t_be88b9e6bf501d 1-29
+dc-cms/content/widgets/nexus-checkout-heading.xml
+  s_8bdb96b2688c44::t_cde7e2ba651af5 1-20
+dc-cms/content/widgets/nexus-checkout-summary.xml
+  s_8bdb96b2688c44::t_48acc236467ba7 1-20
+dc-cms/content/widgets/nexus-checkout.xml
+  s_8bdb96b2688c44::t_ff9cbeeee9a956 1-28
+dc-cms/content/widgets/nexus-footer.xml
+  s_8bdb96b2688c44::t_bb1366e4454178 1-48
+dc-cms/content/widgets/nexus-header.xml
+  s_8bdb96b2688c44::t_669d54a8643cc9 1-31
+dc-cms/content/widgets/nexus-home-banner.xml
+  s_8bdb96b2688c44::t_b4fe3581351aab 1-26
+dc-cms/content/widgets/nexus-home-cta.xml
+  s_8bdb96b2688c44::t_39d16aebf48fd8 1-23
+dc-cms/content/widgets/nexus-home-featured.xml
+  s_8bdb96b2688c44::t_940ba5a68ea11a 1-26
+dc-cms/content/widgets/nexus-home-genres.xml
+  s_8bdb96b2688c44::t_1c390de297ff88 1-21
+dc-cms/content/widgets/nexus-home-step-activate.xml
+  s_8bdb96b2688c44::t_40e424b30c44ef 1-22
+dc-cms/content/widgets/nexus-home-step-edition.xml
+  s_8bdb96b2688c44::t_ae487d024f2bcd 1-22
+dc-cms/content/widgets/nexus-home-step-launcher.xml
+  s_8bdb96b2688c44::t_b8a5dbbaccfede 1-22
+dc-cms/content/widgets/nexus-menu.xml
+  s_8bdb96b2688c44::t_5d2575038feaf5 1-33
+dc-cms/content/widgets/nexus-product-breadcrumb.xml
+  s_8bdb96b2688c44::t_40575f951d84d1 1-33
+dc-cms/content/widgets/nexus-product-details.xml
+  s_8bdb96b2688c44::t_fd072da7b67f7f 1-20
+dc-cms/content/widgets/nexus-support-breadcrumb.xml
+  s_8bdb96b2688c44::t_c52ad0947bb68a 1-29
+dc-cms/content/widgets/nexus-support-faq.xml
+  s_8bdb96b2688c44::t_5025baeb8f4313 1-42
+dc-cms/content/widgets/nexus-support-lead.xml
+  s_8bdb96b2688c44::t_878678e4f9643d 1-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7020ce984ad0a7288a008e1e2debf018fd23a8c4",
+  "prompts": {},
+  "sessions": {
+    "s_1e282856c6aa74": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ab91c63f-a7a3-4412-9d1f-ba8d6668155c",
+        "model": "cursor-grok-4.6-high"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    },
+    "s_343f7fed1793cb": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7e95dc95-249c-4127-b89c-cbd52c3d2a54",
+        "model": "grok-4.6"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    },
+    "s_8bdb96b2688c44": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d390901ebffeEOUTYA6NjNFXin",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    },
+    "s_cc3448ec08112d": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "14a8c6ce-256e-4827-9b92-e20e97e82326",
+        "model": "cursor-grok-4.6-high"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    },
+    "s_d1309a2e8aafd5": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "b44de36f-b21f-4179-95ba-e78ff9e06615",
+        "model": "cursor-grok-4.6-high"
+      },
+      "human_author": "stswoon <xx@xx.xx>"
+    }
+  }
+}
